@@ -2184,6 +2184,21 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 .w4-pms{aspect-ratio:auto;height:auto;align-self:start}
 .w4-pms .bd{min-height:300px}.w4-pms li{font-size:21px}.w4-pms li span{font-size:15px}
 .w4-pms .ev b{font-size:28px}
+.w4-fin{display:flex;align-items:stretch;margin-top:28px;zoom:1.12}
+.w4-fin>i{flex:none;width:40px;display:grid;place-items:center;font-style:normal;font-size:26px;color:var(--muted)}
+.w4-fin>div{flex:1;background:var(--canvas);border-radius:14px;padding:18px 22px;display:flex;flex-direction:column;gap:6px;border-top:6px solid var(--strong)}
+.w4-fin>div.on{flex:1.3;background:var(--accent-soft);border-top-color:var(--accent)}
+.w4-fin>div.ex{background:#fff;border:2px dashed var(--strong);border-top:6px solid var(--ink)}
+.w4-fin small{font-size:17px;font-weight:800;color:var(--muted)}.w4-fin .on small{color:var(--accent)}
+.w4-fin b{font-size:25px;letter-spacing:-.02em}.w4-fin span{font-size:18px;color:var(--ink2);font-weight:600}
+#final .g2{zoom:1.12}
+#ftest .w4-steps{zoom:1.1}#ftest .w4-cmp3{zoom:1.2}
+#solo .w4-solo{zoom:1.15}#solo .w4-solo h4{font-size:28px}
+#road .w4-road{zoom:1.08}
+#final .w4-fin{zoom:1.3}#final .g2{zoom:1.35;margin-top:30px!important}
+#solo .w4-solo{zoom:1.45}
+#road .w4-road{zoom:1.15}
+#ftest .w4-steps{zoom:1.22}#ftest .w4-cmp3{zoom:1.35}
 
 </style>
 </head>
@@ -2224,15 +2239,17 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
 </section>
 
-<section class="slide" id="road" data-title="14주차 · 15주차 · 과제전" data-note="14주차(오늘): 외부 사용자 테스트 설계 · 시연 전 수정 목록 마무리 · 폴리싱 · 피그잼 영상 구상 · README. 15주차 전까지: 외부 사용자 테스트 시행 · 영상 촬영 · 편집. 기능 동결은 그대로 → 새 기능 없이 다듬기만. 15주차: 수업 시작 전에 영상 · 발표 자료 제출 → 팀마다 영상 상영 → 팀원마다 1분 포스트모템 → 질문. 과제전: 배포 주소 + 아카이빙 영상 + README + 포트폴리오 한 장이 전시됨. 15주차 상영본을 과제전에 그대로 씀 → 오늘부터 과제전용으로 만들기.">
+<section class="slide" id="road" data-title="14주차 · 15주차 · 과제전" data-note="14주차(오늘): 외부 사용자 테스트 설계 · 시연 전 수정 목록 마무리 · 폴리싱 · 피그잼 영상 구상 · README. 15주차 전까지: 외부 사용자 테스트 시행 · 영상 촬영 · 편집. 기능 동결은 그대로 → 새 기능 없이 다듬기만. 15주차: 수업 시작 전에 영상 · 발표 자료 제출 → 마지막 사용자 테스트(최종 판 · 베타 카드 그대로) → 팀마다 영상 상영 → 팀원마다 1분 포스트모템 → 질문. 과제전 전날: 팀 · 개인 전체 과제 최종 제출(과제전은 학기 종료 뒤). 과제전: 배포 주소 + 아카이빙 영상 + README + 포트폴리오 한 장이 전시됨. 15주차 상영본을 과제전에 그대로 씀 → 오늘부터 과제전용으로 만들기.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 15주차 상영본을 과제전에 그대로</p>
   <h2 class="a" style="--d:.2s">14주차 · 15주차 · 과제전</h2>
   <div class="w4-road a" style="--d:.3s">
     <div class="on"><small>14주차 · 오늘</small><h4>다듬고 기록하기</h4><ul><li>외부 사용자 테스트 설계</li><li>폴리싱 체크리스트</li><li>피그잼 영상 구상</li><li>README · 포트폴리오 한 장</li></ul></div>
     <i>→</i>
-    <div><small>15주차</small><h4>영상 상영 · 포스트모템</h4><ul><li>팀 영상 상영</li><li>팀원마다 1분 · 시행착오</li><li>질문</li></ul></div>
+    <div><small>15주차</small><h4>테스트 · 상영 · 포스트모템</h4><ul><li>마지막 사용자 테스트</li><li>팀 영상 상영</li><li>팀원마다 1분 · 시행착오</li></ul></div>
     <i>→</i>
-    <div class="ex"><small>과제전</small><h4>전시</h4><ul><li>배포 주소 · 아카이빙 영상</li><li>전체 플로우 녹화</li><li>README · 포트폴리오 한 장</li></ul></div>
+    <div><small>과제전 전날</small><h4>전체 과제 최종 제출</h4><ul><li>팀 최종본</li><li>개인 과제 · 포트폴리오 한 장</li></ul></div>
+    <i>→</i>
+    <div class="ex"><small>과제전 · 학기 종료 뒤</small><h4>전시</h4><ul><li>배포 주소 · 영상</li><li>README · 포트폴리오</li></ul></div>
   </div>
   <p class="msg a" style="--d:.5s">기능 동결은 그대로 · 새 기능 없이 다듬기만</p>
 </section>
@@ -2263,14 +2280,14 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
   <div class="say a" style="--d:.45s;margin-top:28px;font-size:25px"><small>시작하는 말 · 예</small>"서비스를 시험하는 거라 틀려도 괜찮아요. 화면과 하신 말을 메모하고, 이름은 남기지 않아요. 언제든 그만두셔도 돼요. 화면 녹화를 소개 영상에 써도 될까요?"</div>
 </section>
-<section class="slide" id="past" data-part="지난 학기 작품" data-title="지난 학기 과제전 작품" data-note="지난 학기 과제전 작품 몇 개를 같이 열어 봄(주소는 수업 때 띄움 · 카드의 링크를 눌러 열기). 작품마다 같은 순서로 봄: 첫 화면 5초 → 무엇을 하는 서비스인지 말할 수 있나 · 영상 첫 10초 → 무엇이 보이나 · README 첫 줄 → 처음 온 사람이 알 수 있나. 마지막으로 '이 작품이 다른 작품과 구별되는 점' 하나를 말해 보기. 잘된 점을 먼저 짚고, 우리 팀이 가져올 것 하나를 팀 메모에.">
-  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 작품마다 같은 순서로 보기</p>
+<section class="slide" id="past" data-part="지난 학기 작품" data-title="지난 학기 과제전 작품" data-note="지난 학기 과제전 작품 몇 개를 같이 열어 봄(구글 드라이브에서 영상 · 화면 캡처 · README를 직접 열어 보여 줌). 작품마다 같은 순서로 봄: 첫 화면 5초 → 무엇을 하는 서비스인지 말할 수 있나 · 영상 첫 10초 → 무엇이 보이나 · README 첫 줄 → 처음 온 사람이 알 수 있나. 마지막으로 '이 작품이 다른 작품과 구별되는 점' 하나를 말해 보기. 잘된 점을 먼저 짚고, 우리 팀이 가져올 것 하나를 팀 메모에.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 구글 드라이브에서 열기 · 작품마다 같은 순서로</p>
   <h2 class="a" style="--d:.2s">지난 학기 과제전 작품</h2>
   <div class="split a" style="--d:.3s;grid-template-columns:7.6fr 4.4fr">
     <div class="w4-past">
-      <a class="pc" data-slot="1" href="#" aria-disabled="true"><span class="th"><i></i></span><b>작품 1</b><small>배포 주소 · 영상</small></a>
-      <a class="pc" data-slot="2" href="#" aria-disabled="true"><span class="th"><i></i></span><b>작품 2</b><small>배포 주소 · 영상</small></a>
-      <a class="pc" data-slot="3" href="#" aria-disabled="true"><span class="th"><i></i></span><b>작품 3</b><small>배포 주소 · 영상</small></a>
+      <div class="pc"><span class="th"><i></i></span><b>작품 1</b><small>구글 드라이브 · 수업 때 열기</small></div>
+      <div class="pc"><span class="th"><i></i></span><b>작품 2</b><small>구글 드라이브 · 수업 때 열기</small></div>
+      <div class="pc"><span class="th"><i></i></span><b>작품 3</b><small>구글 드라이브 · 수업 때 열기</small></div>
     </div>
     <div class="col">
       <div class="w4-look">
@@ -2375,7 +2392,7 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   <div class="dcard a" style="--d:.2s"><h2>아카이빙</h2><p>주소가 닫혀도 작품을 보여 줄 기록</p></div>
 </section>
 
-<section class="slide" id="set" data-title="과제전 제출물" data-note="팀: 배포 주소(최종 판 v1.0 태그) · 아카이빙 영상 1–2분(기능 소개 영상 또는 트레일러 영상 · 15주차 상영본 = 과제전 상영본) · 전체 플로우 녹화 영상(처음 화면부터 마지막 화면까지 화면 녹화 · 길게 편집하지 않음 · 과제전에서 직접 써 보기 어려운 관람객용 · 배포 주소가 닫혀도 서비스가 어떻게 움직였는지 남음) · README. 필요하면 실사 영상(사용 장면 · 외부 사용자 테스트에서 동의받은 장면)이나 설명 영상(기술 · 과정)을 더 내도 됨. 개인: 포트폴리오 한 장(PDF) · 마감은 15주차 수업이 끝난 뒤. 영상은 15주차 수업 전에 제출 → 상영 순서대로 틀어 둠. 파일 형식 · 제출 위치 · 마감 시각은 eTL 안내.">
+<section class="slide" id="set" data-title="과제전 제출물" data-note="팀: 배포 주소(최종 판 v1.0 태그) · 아카이빙 영상 1–2분(기능 소개 영상 또는 트레일러 영상 · 15주차 상영본 = 과제전 상영본) · 전체 플로우 녹화 영상(처음 화면부터 마지막 화면까지 화면 녹화 · 길게 편집하지 않음 · 과제전에서 직접 써 보기 어려운 관람객용 · 배포 주소가 닫혀도 서비스가 어떻게 움직였는지 남음) · README. 필요하면 실사 영상(사용 장면 · 외부 사용자 테스트에서 동의받은 장면)이나 설명 영상(기술 · 과정)을 더 내도 됨. 개인: 포트폴리오 한 장(PDF) · 15주차 수업 뒤 · 과제전 전날까지. 영상은 15주차 수업 전에 제출 → 상영 순서대로 틀어 둠. 파일 형식 · 제출 위치 · 마감 시각은 eTL 안내.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 팀 · 개인 · 파일 형식과 마감 시각은 eTL</p>
   <h2 class="a" style="--d:.2s">과제전 제출물</h2>
   <div class="w4-set w4-set2 a" style="--d:.3s">
@@ -2386,9 +2403,35 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
       <div><span class="ic doc"><i></i><i></i><i></i><i></i></span><h4>배포 주소 · README</h4><p><code>v1.0</code> 태그 · 저장소 첫 화면</p></div>
     </div>
     <div class="me"><span class="who">개인</span>
-      <div><span class="ic one"><i></i><i></i></span><h4>포트폴리오 한 장</h4><p>팀에서 맡은 것 · 개인 과제</p><p class="w4-due">마감 · 15주차 수업 뒤</p></div>
+      <div><span class="ic one"><i></i><i></i></span><h4>포트폴리오 한 장</h4><p>팀에서 맡은 것 · 개인 과제</p><p class="w4-due">마감 · 과제전 전날</p></div>
     </div>
   </div>
+</section>
+
+<section class="slide" id="final" data-title="최종 제출 · 과제전 전날까지" data-note="과제전은 학기가 끝난 뒤에 열림. 전체 과제의 최종본은 과제전 전날까지 제출. 15주차 수업 전에 낸 영상 · 발표 자료는 상영본 → 15주차 마지막 사용자 테스트와 포스트모템에서 나온 것을 반영해 최종본으로 다시 낼 수 있음. 팀 최종본: 배포 주소(마지막 수정을 반영한 v1.0 태그 · 고친 것이 있으면 v1.0.1처럼 새 태그) · README · 아카이빙 영상 최종본 · 전체 플로우 녹화 · 테스트 기록(알파 · 베타 · 외부 · 최종 비교표). 개인 최종본: 개인 과제 최종본(배포 주소 · 저장소) · 포트폴리오 한 장 PDF. 과제전 전날 이후에는 배포 주소를 바꾸지 않음 → 전시 중에 화면이 바뀌거나 깨지지 않게. 날짜 · 제출 위치 · 파일 이름은 eTL 안내.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 과제전은 학기 종료 뒤 · 날짜와 제출 위치는 eTL</p>
+  <h2 class="a" style="--d:.2s">최종 제출 · 과제전 전날까지</h2>
+  <div class="w4-fin a" style="--d:.3s">
+    <div><small>15주차 수업 전</small><b>상영본</b><span>영상 · 플로우 녹화 · 발표 자료</span></div><i>→</i>
+    <div><small>15주차</small><b>테스트 · 포스트모템</b><span>마지막으로 고칠 것</span></div><i>→</i>
+    <div class="on"><small>과제전 전날</small><b>전체 과제 최종본</b><span>팀 · 개인</span></div><i>→</i>
+    <div class="ex"><small>과제전</small><b>전시</b><span>배포 주소는 그대로</span></div>
+  </div>
+  <div class="g2 a" style="--d:.45s;margin-top:24px">
+    <div class="card flat" style="--c:var(--accent)"><span class="k">팀 최종본</span><p>배포 주소 · <code>v1.0</code> 태그 · README · 아카이빙 영상 · 전체 플로우 녹화 · 테스트 기록</p></div>
+    <div class="card flat"><span class="k">개인 최종본</span><p>개인 과제 최종본 · 배포 주소 · 저장소 · 포트폴리오 한 장 PDF</p></div>
+  </div>
+</section>
+
+<section class="slide" id="solo" data-title="과제전 · 개인 작업 전시" data-note="과제전에서 팀 프로젝트와 함께 개인 작업도 보여 주기를 추천. 온라인 전시: 개인 과제 최종 버전은 필수 · 배포 주소와 한 문장 · 대표 화면 · 과제전 전날까지 최종본 제출. 오프라인 전시: 희망하는 사람만 · 관람객이 직접 써 보며 사용자 피드백을 받을 수 있음 · 노트북이나 휴대폰 · QR · 피드백을 받을 메모나 질문 하나를 준비. 라운지 서울 전시에서 책자를 만든 학생은 과제전 당일 책자를 함께 전시. 자리 · 준비물은 eTL 공지.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 팀 프로젝트와 함께 개인 작업도 · 자리 · 준비물은 eTL</p>
+  <h2 class="a" style="--d:.2s">과제전 · 개인 작업 전시</h2>
+  <div class="g3 a w4-solo" style="--d:.3s;margin-top:30px">
+    <div class="card flat" style="--c:var(--accent)"><span class="k">온라인 전시 · 필수</span><h4>개인 과제 최종 버전</h4><p>배포 주소 · 한 문장 · 대표 화면 · 과제전 전날까지</p></div>
+    <div class="card flat"><span class="k">오프라인 전시 · 희망자</span><h4>관람객이 직접 써 보기</h4><p>사용자 피드백을 받을 기회 · 노트북이나 휴대폰 · QR · 물어볼 질문 하나</p></div>
+    <div class="card flat"><span class="k">라운지 서울 전시 책자</span><h4>만든 학생은 당일 전시</h4><p>책자를 가져와 작품 옆에</p></div>
+  </div>
+  <p class="msg a" style="--d:.5s">과제전에서 개인 작업도 함께 보여 주기를 추천</p>
 </section>
 
 <section class="slide" id="format" data-title="기능 소개 영상 · 트레일러 영상" data-note="아카이빙 영상은 1–2분 · 두 형식 중 하나를 팀이 피그잼에서 고름. 기능 소개 영상: 주요 기능을 하나씩 보여 주며 어떻게 쓰는지 안내 · 화면 녹화가 중심 · 자막으로 단계 안내 · 처음 쓰는 사람이 따라 할 수 있게 · 도구형 · 정보형 서비스에 어울림. 구조 예: 문제 장면 → 서비스 한 문장 → 기능 1 · 2 · 3 → 배포 주소. 트레일러 영상: 분위기와 장면으로 궁금하게 만듦 · 실사 장면과 짧은 화면 컷 · 음악 · 기능은 전부 보여 주지 않음 · 감상형 · 경험형 서비스에 어울림. 구조 예: 장면 → 질문 한 줄 → 짧은 시연 컷 → 제목 · 주소. 어느 쪽이든 처음 10초는 사용 장면부터 · 소리 없이도 이해되게 자막 · 마지막 화면에 배포 주소와 QR을 몇 초 멈춤. 시간 칸은 2분 예시 · 1분이면 비율 그대로 줄임. 어떻게 쓰는지 전부 보여 주는 일은 전체 플로우 녹화가 맡음.">
@@ -2456,8 +2499,8 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
 </section>
 
-<section class="slide" id="onepage" data-title="포트폴리오 한 장" data-note="개인 과제. A4 가로 한 장 · PDF · 마감은 15주차 수업이 끝난 뒤(포스트모템에서 들은 것까지 반영 가능). 학기 뒤 포트폴리오에 바로 넣을 수 있게. 왼쪽 큰 칸: 팀 프로젝트 · 대표 화면 · 한 문장 · 내가 맡은 것(이슈 · PR 번호) · 내가 내린 판단 하나와 이유. 오른쪽 작은 칸: 개인 과제 최종본 · 대표 화면 · 한 문장 · 배포 주소 QR. 아래 줄: 쓴 기술 · AI 도구. '열심히 했다' 대신 맡은 일과 판단을 문장으로. 틀은 실습 안내 페이지 · 이름 · 학번은 제출 파일 이름에만.">
-  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 개인 과제 · A4 가로 · 마감 15주차 수업 뒤</p>
+<section class="slide" id="onepage" data-title="포트폴리오 한 장" data-note="개인 과제. A4 가로 한 장 · PDF · 15주차 수업이 끝난 뒤 과제전 전날까지(포스트모템에서 들은 것까지 반영 가능). 학기 뒤 포트폴리오에 바로 넣을 수 있게. 왼쪽 큰 칸: 팀 프로젝트 · 대표 화면 · 한 문장 · 내가 맡은 것(이슈 · PR 번호) · 내가 내린 판단 하나와 이유. 오른쪽 작은 칸: 개인 과제 최종본 · 대표 화면 · 한 문장 · 배포 주소 QR. 아래 줄: 쓴 기술 · AI 도구. '열심히 했다' 대신 맡은 일과 판단을 문장으로. 틀은 실습 안내 페이지 · 이름 · 학번은 제출 파일 이름에만.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 개인 과제 · A4 가로 · 마감 과제전 전날</p>
   <h2 class="a" style="--d:.2s">포트폴리오 한 장</h2>
   <div class="split a" style="--d:.3s;grid-template-columns:7.4fr 4.6fr">
     <div class="w4-one">
@@ -2553,13 +2596,28 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
     <div><b class="n">5</b><h4>찍을 목록</h4><span class="ls"><i>전체 플로우 녹화 · B</i><i>실사 · 창가 · C</i><i>화면 녹화 컷 · D</i></span><small>맡은 사람까지</small></div>
   </div>
 </section>
-<section class="slide divider" id="div4" data-part="15주차 안내" data-title="15주차 · 영상 상영 · 포스트모템" data-note="15주차 = 팀 영상 상영 + 팀원마다 1분 포스트모템 발표. 포스트모템(회고) = 끝난 프로젝트에서 무엇이 막혔고 왜 그랬고 무엇을 바꿨는지, 다음에는 어떻게 할지 돌아보는 것. 시행착오를 나누는 시간 → 다른 팀이 다음 프로젝트에서 같은 곳에서 막히지 않게.">
-  <div class="dvis fd" style="--d:.05s"><canvas data-pat="contour" width="1600" height="825" aria-hidden="true"></canvas><div class="dl"><span class="ko on" style="--k:0">영상 상영</span><span class="ko" style="--k:1">팀원마다 1분</span><span class="ko" style="--k:2">시행착오</span></div></div>
-  <div class="dcard a" style="--d:.2s"><h2>15주차 · 영상 상영 · 포스트모템</h2><p>팀원마다 1분 · 어떤 시행착오를 겪었나</p></div>
+<section class="slide divider" id="div4" data-part="15주차 안내" data-title="15주차 · 사용자 테스트 · 상영 · 포스트모템" data-note="15주차 = 마지막 사용자 테스트(최종 판) → 팀 영상 상영 + 팀원마다 1분 포스트모템 발표. 포스트모템(회고) = 끝난 프로젝트에서 무엇이 막혔고 왜 그랬고 무엇을 바꿨는지, 다음에는 어떻게 할지 돌아보는 것. 시행착오를 나누는 시간 → 다른 팀이 다음 프로젝트에서 같은 곳에서 막히지 않게.">
+  <div class="dvis fd" style="--d:.05s"><canvas data-pat="contour" width="1600" height="825" aria-hidden="true"></canvas><div class="dl"><span class="ko on" style="--k:0">마지막 사용자 테스트</span><span class="ko" style="--k:1">영상 상영</span><span class="ko" style="--k:2">팀원마다 1분</span></div></div>
+  <div class="dcard a" style="--d:.2s"><h2>15주차 · 사용자 테스트 · 상영 · 포스트모템</h2><p>최종 판으로 마지막 확인 · 팀원마다 1분 시행착오</p></div>
 </section>
 
-<section class="slide" id="w15" data-title="15주차 진행" data-note="팀 순서대로 반복. 1 팀 영상 상영(수업 전에 제출한 파일 · 강사 노트북에서 순서대로 틀어 둠 → 연결 시간 줄이기). 2 팀원마다 1분 포스트모템 · 한 사람씩 앞으로 · 슬라이드 1장(증거 한 장) · 1분이 되면 종소리 → 문장을 마치고 다음 사람. 3 질문 · 다른 팀과 강사. 4 다음 팀. 팀 슬라이드 = 팀 표지 1장 + 팀원마다 1장을 한 파일로. 상영 순서는 eTL 공지.">
-  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 팀 순서대로 · 영상과 발표 자료는 수업 전에 제출</p>
+<section class="slide" id="ftest" data-title="마지막 사용자 테스트" data-note="15주차 수업에서 먼저 진행 · 최종 판(v1.0 배포 주소)으로. 베타와 같은 방식 · 라운드 하나 · 다른 팀이 테스터(짝은 수업 때 공지). 과업 카드 · 5초 테스트 · 확인 질문은 베타 카드 그대로 → 알파 · 베타 · 외부 · 최종을 같은 질문으로 비교. 테스터는 소리 내어 생각하기 · 팀은 돕지 않고 관찰 기록. 결과는 비교표에 최종 열 → 판정(목표 달성 · 개선됐지만 미달 · 변화 없음 · 하락). 고칠 것은 문구 · 버그만(기능 동결) → 과제전 전날까지 고치고 README의 '테스트에서 바꾼 것'에. 이 결과도 포스트모템의 증거로 쓸 수 있음.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 15주차 수업 · 최종 판 · 베타 카드 그대로</p>
+  <h2 class="a" style="--d:.2s">마지막 사용자 테스트</h2>
+  <div class="bt-steps a w4-steps" style="--d:.3s">
+    <div><h4>준비</h4><span><code>v1.0</code> 배포 주소 · 휴대폰 · 베타 카드</span></div><i>→</i>
+    <div class="on" style="flex:1.5"><h4>라운드 하나</h4><span>다른 팀이 테스터 · 5초 테스트 · 과업 3개 · 확인 질문</span></div><i>→</i>
+    <div><h4>비교표 최종 열</h4><span>판정 · 막힌 곳은 이슈</span></div><i>→</i>
+    <div><h4>마지막 수정</h4><span>문구 · 버그만 · 과제전 전날까지</span></div>
+  </div>
+  <div class="w4-cmp3 a" style="--d:.45s">
+    <span class="k">같은 질문으로</span>
+    <span>알파</span><i>→</i><span>베타</span><i>→</i><span>외부</span><i>→</i><span class="on">최종</span>
+  </div>
+</section>
+
+<section class="slide" id="w15" data-title="15주차 진행" data-note="마지막 사용자 테스트가 끝나면 팀 순서대로 반복. 1 팀 영상 상영(수업 전에 제출한 파일 · 강사 노트북에서 순서대로 틀어 둠 → 연결 시간 줄이기). 2 팀원마다 1분 포스트모템 · 한 사람씩 앞으로 · 슬라이드 1장(증거 한 장) · 1분이 되면 종소리 → 문장을 마치고 다음 사람. 3 질문 · 다른 팀과 강사. 4 다음 팀. 팀 슬라이드 = 팀 표지 1장 + 팀원마다 1장을 한 파일로. 상영 순서는 eTL 공지.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 마지막 사용자 테스트 뒤 · 팀 순서대로</p>
   <h2 class="a" style="--d:.2s">15주차 진행</h2>
   <div class="w4-run a" style="--d:.3s">
     <div class="vd"><span class="ic vid"><i></i></span><b>팀 영상 상영</b><small>제출한 파일 · 순서대로</small></div>
@@ -2639,13 +2697,14 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
 </section>
 
-<section class="slide" id="ready15" data-title="15주차 전에 준비할 것" data-note="팀: 영상 파일 · 팀 발표 자료(팀 표지 1장 + 팀원마다 1장 · 한 파일) → 15주차 수업 전까지 eTL 제출 · 파일 형식과 마감은 eTL 안내. 개인: 1분 대본(틀의 네 칸) · 증거 한 장 · 소리 내어 1분 재기 → 길면 시행착오 설명부터 줄이기. 팀원끼리 시행착오가 겹치지 않게 미리 나누기(기술 · 협업 · AI · 테스트 · 디자인 등).">
+<section class="slide" id="ready15" data-title="15주차 전에 준비할 것" data-note="팀: 아카이빙 영상 · 전체 플로우 녹화 · 마지막 사용자 테스트 준비(v1.0 배포 주소 · 베타 카드 · 휴대폰) · 팀 발표 자료(팀 표지 1장 + 팀원마다 1장 · 한 파일) → 15주차 수업 전까지 eTL 제출 · 파일 형식과 마감은 eTL 안내. 개인: 1분 대본(틀의 네 칸) · 증거 한 장 · 소리 내어 1분 재기 → 길면 시행착오 설명부터 줄이기. 팀원끼리 시행착오가 겹치지 않게 미리 나누기(기술 · 협업 · AI · 테스트 · 디자인 등).">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 마감 · 파일 형식은 eTL 안내</p>
   <h2 class="a" style="--d:.2s">15주차 전에 준비할 것</h2>
   <div class="g2 a" style="--d:.3s;margin-top:22px">
     <div class="ticks w4-t1">
       <span class="cap2">팀</span>
-      <label><input type="checkbox"><span>영상 파일<small>과제전 상영본과 같은 것</small></span></label>
+      <label><input type="checkbox"><span>아카이빙 영상 · 전체 플로우 녹화<small>상영본 · 최종본은 과제전 전날까지</small></span></label>
+      <label><input type="checkbox"><span>마지막 사용자 테스트 준비<small><code>v1.0</code> 배포 주소 · 베타 카드</small></span></label>
       <label><input type="checkbox"><span>팀 발표 자료 한 파일<small>팀 표지 1장 + 팀원마다 1장</small></span></label>
       <label><input type="checkbox"><span>시행착오 나누기<small>팀원끼리 겹치지 않게</small></span></label>
     </div>
@@ -2657,12 +2716,12 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
     </div>
   </div>
 </section>
-<section class="slide" id="next" data-part="마무리" data-title="다음 주까지" data-note="오늘 남길 것(eTL 활동 보고서와 같음): 외부 사용자 테스트 설계 · 피그잼 영상 구상 ①–⑤ · 갤러리 워크에서 고른 tasks.md 줄 · 폴리싱 체크리스트. 팀 · 15주차 수업 전까지: 외부 사용자 테스트 시행 → 폴리싱 PR 병합 → v1.0 태그 → 영상 촬영 · 편집 → 아카이빙 영상 · 전체 플로우 녹화 · 팀 발표 자료 제출. 개인: 1분 대본과 슬라이드 1장은 15주차 수업 전까지 · 포트폴리오 한 장(PDF)은 15주차 수업이 끝난 뒤 마감. 마감 시각 · 제출 방법은 eTL 안내.">
+<section class="slide" id="next" data-part="마무리" data-title="다음 주까지" data-note="오늘 남길 것(eTL 활동 보고서와 같음): 외부 사용자 테스트 설계 · 피그잼 영상 구상 ①–⑤ · 갤러리 워크에서 고른 tasks.md 줄 · 폴리싱 체크리스트. 팀 · 15주차 수업 전까지: 외부 사용자 테스트 시행 → 폴리싱 PR 병합 → v1.0 태그 → 영상 촬영 · 편집 → 아카이빙 영상 · 전체 플로우 녹화 · 팀 발표 자료 제출. 개인: 1분 대본과 슬라이드 1장은 15주차 수업 전까지 · 15주차에는 마지막 사용자 테스트(최종 판). 전체 과제 최종본(팀 · 개인 과제 · 포트폴리오 한 장 PDF)은 과제전 전날까지 · 과제전은 학기 종료 뒤. 마감 시각 · 제출 방법은 eTL 안내.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 오늘 남길 것 · 피그잼 영상 구상 · 외부 테스트 설계 · tasks.md</p>
   <h2 class="a" style="--d:.2s">다음 주까지</h2>
   <div class="g2 a" style="--d:.3s;margin-top:28px">
     <div class="col"><span class="cap2">팀 · 15주차 수업 전</span><div class="xloop"><span>외부 사용자 테스트</span><i>→</i><span>폴리싱 PR · <code>v1.0</code></span><i>→</i><span>촬영 · 편집</span><i>→</i><span class="on">아카이빙 영상 · 전체 플로우 녹화 · 발표 자료</span></div></div>
-    <div class="col"><span class="cap2">개인</span><div class="xloop"><span>1분 대본</span><i>→</i><span class="on">슬라이드 1장</span><i>→</i><span>포트폴리오 한 장 초안</span></div><p class="w4-sm" style="margin-top:6px">포트폴리오 한 장 PDF 마감 · 15주차 수업 뒤</p></div>
+    <div class="col"><span class="cap2">개인</span><div class="xloop"><span>1분 대본</span><i>→</i><span class="on">슬라이드 1장</span><i>→</i><span>포트폴리오 한 장 초안</span></div><p class="w4-sm" style="margin-top:6px">15주차 마지막 사용자 테스트 → 과제전 전날 · 팀 · 개인 전체 과제 최종 제출</p></div>
   </div>
 </section>
 
