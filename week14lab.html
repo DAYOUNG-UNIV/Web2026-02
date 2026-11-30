@@ -636,7 +636,7 @@ figure.shot figcaption .exq{vertical-align:1px}
     <li><a href="#polish">폴리싱</a></li>
     <li><a href="#gallery">갤러리 워크</a></li>
     <li><a href="#video">제출물 · 영상 형식</a><a href="#plan">피그잼 · 영상 구상</a><a href="#readme">README</a><a href="#onepage">개인 포트폴리오</a></li>
-    <li><a href="#final">최종 제출 · 과제전</a><a href="#w15">15주차 · 테스트 · 포스트모템</a></li>
+    <li><a href="#final">최종 제출 · 과제전</a><a href="#w15">15주차 · 발표 · 사용자 테스트</a></li>
     <li class="sep" aria-hidden="true"></li>
     <li><a href="#next">오늘 점검 · 다음 주까지</a></li>
   </ol>
@@ -653,7 +653,7 @@ figure.shot figcaption .exq{vertical-align:1px}
       <tr><th>언제</th><th>할 일</th><th>남는 것</th></tr>
       <tr><td><b>14주차 · 오늘</b></td><td>외부 사용자 테스트 설계 · 폴리싱 · 갤러리 워크 · 피그잼 영상 구상</td><td>테스트 설계 · 체크리스트 · tasks.md · 피그잼 ①–⑤</td></tr>
       <tr><td><b>15주차 수업 전</b></td><td>외부 사용자 테스트 시행 · 폴리싱 PR · 촬영 · 편집 · 제출</td><td><code>docs/external-test.md</code> · 아카이빙 영상 · 전체 플로우 녹화 · 팀 발표 자료</td></tr>
-      <tr><td><b>15주차</b></td><td>마지막 사용자 테스트 → 팀 영상 상영 → 팀원마다 1분 포스트모템 → 질문</td><td>비교표 최종 열 · 포스트모템 메모</td></tr>
+      <tr><td><b>15주차</b></td><td>팀마다 한 줄 소개 · 영상 → 팀원마다 소감 1장 · 1분 → 질문 → 마지막 사용자 테스트 → 마무리</td><td>포스트모템 메모 · 비교표 최종 열</td></tr>
       <tr><td><b>과제전 전날</b></td><td>팀 · 개인 전체 과제 최종 제출</td><td>팀 최종본 · 개인 과제 최종본 · 개인 포트폴리오(PDF · 웹)</td></tr>
       <tr><td><b>과제전 · 학기 종료 뒤</b></td><td>전시 · 개인 작업 온라인 전시(필수) · 오프라인 전시(희망자)</td><td>배포 주소 · 아카이빙 영상 · 전체 플로우 녹화 · README · 개인 포트폴리오 · 책자</td></tr>
     </table></div>
@@ -906,7 +906,7 @@ docs/alpha-test.md · docs/beta-test.md
     <div class="twrap"><table class="tbl">
       <tr><th>언제</th><th>무엇</th><th>메모</th></tr>
       <tr><td><b>15주차 수업 전</b></td><td>상영본 · 아카이빙 영상 · 전체 플로우 녹화 · 팀 발표 자료</td><td>15주차에 상영</td></tr>
-      <tr><td><b>15주차</b></td><td>마지막 사용자 테스트 · 포스트모템</td><td>마지막으로 고칠 것 정하기 · 문구 · 버그만</td></tr>
+      <tr><td><b>15주차</b></td><td>포스트모템 · 마지막 사용자 테스트</td><td>마지막으로 고칠 것 정하기 · 문구 · 버그만</td></tr>
       <tr><td><b>과제전 전날</b></td><td>전체 과제 최종본 · 팀 · 개인</td><td>영상 · 발표 자료도 최종본으로 다시 낼 수 있음</td></tr>
       <tr><td><b>과제전</b></td><td>전시</td><td>과제전 전날 이후에는 배포 주소를 바꾸지 않기</td></tr>
     </table></div>
@@ -926,23 +926,24 @@ docs/alpha-test.md · docs/beta-test.md
   </section>
 
   <section class="sec" id="w15">
-    <h2>15주차 · 사용자 테스트 · 상영 · 포스트모템<small>최종 판 · 팀원마다 1분</small></h2>
-    <div class="h3">마지막 사용자 테스트 · 수업 처음</div>
+    <h2>15주차 · 발표 · 사용자 테스트<small>팀원마다 1분 · 최종 판</small></h2>
+    <div class="h3">한 줄 소개 · 영상 · 소감 · 팀 순서대로</div>
+    <ol class="steps">
+      <li>팀 표지로 프로젝트 한 줄 소개 → 영상 상영 · 수업 전에 제출한 파일</li>
+      <li>팀원마다 소감 1장 · 1분 · 한 사람씩 · 시행착오 하나 · 1분이 되면 종소리 → 문장을 마치고 다음 사람</li>
+      <li>질문 · 다른 팀 · 강사</li>
+      <li>다음 팀 · 마지막 팀이 끝나면 바로 마지막 사용자 테스트</li>
+    </ol>
+    <p class="sm mut">팀 발표 자료 = 팀 표지 1장(한 줄 소개) + 팀원마다 소감 1장 · 한 파일 · 도구는 자유(Figma · 슬라이드 도구 등) · PDF나 링크로 제출 · 소감은 1분을 넘기지 않기 · 순서는 eTL 공지</p>
+
+    <div class="h3">마지막 사용자 테스트 · 발표가 끝나면 바로</div>
     <ol class="steps">
       <li>준비 · <code>v1.0</code> 배포 주소 · 휴대폰 · 베타 카드</li>
       <li>라운드 하나 · 다른 팀이 테스터 · 5초 테스트 · 과업 3개 · 확인 질문 · 소리 내어 생각하기 · 돕지 않기</li>
       <li>비교표에 최종 열 · 알파 · 베타 · 외부 · 최종을 같은 질문으로 · 판정 · 막힌 곳은 이슈</li>
       <li>마지막 수정 · 문구 · 버그만 · 과제전 전날까지 · README의 테스트에서 바꾼 것에</li>
     </ol>
-    <p class="sm mut">짝은 수업 때 공지 · 결과는 포스트모템의 증거로도 쓸 수 있음</p>
-    <div class="h3">한 줄 소개 · 영상 · 소감 · 팀 순서대로</div>
-    <ol class="steps">
-      <li>팀 표지로 프로젝트 한 줄 소개 → 영상 상영 · 수업 전에 제출한 파일</li>
-      <li>팀원마다 소감 1장 · 1분 · 한 사람씩 · 시행착오 하나 · 1분이 되면 종소리 → 문장을 마치고 다음 사람</li>
-      <li>질문 · 다른 팀 · 강사</li>
-      <li>다음 팀 · 모든 팀이 끝나면 마무리</li>
-    </ol>
-    <p class="sm mut">팀 발표 자료 = 팀 표지 1장(한 줄 소개) + 팀원마다 소감 1장 · 한 파일 · 순서는 eTL 공지</p>
+    <p class="sm mut">짝은 수업 때 공지 · 발표를 마쳐 긴장이 풀린 뒤 진행 · 결과는 개인 포트폴리오 · README에 · 테스트가 끝나면 마무리</p>
 
     <div class="h3">1분 포스트모템 틀 · 한 사람이 한 가지 시행착오</div>
     <div class="cpy"><div class="cpy-h"><span>1분 대본</span><button class="cp" type="button">복사</button></div><pre class="ko"><code>시행착오: (무엇을 하려다 무엇이 안 됐나 · 장면 하나)
@@ -991,7 +992,7 @@ docs/alpha-test.md · docs/beta-test.md
       <li>1분 포스트모템 · 팀원끼리 시행착오 나누기</li>
       <li><span class="k">15주차 수업 전 · 팀</span> 외부 사용자 테스트 시행 → 폴리싱 PR 병합 → <code>v1.0</code> 태그 → 촬영 · 편집 → README → 아카이빙 영상 · 전체 플로우 녹화 · 팀 발표 자료 제출</li>
       <li><span class="k">15주차 수업 전 · 개인</span> 1분 대본 · 포스트모템 슬라이드 1장 · 개인 포트폴리오 초안</li>
-      <li><span class="k">15주차</span> 마지막 사용자 테스트 · 최종 판 · 베타 카드</li>
+      <li><span class="k">15주차</span> 발표 · 이어서 마지막 사용자 테스트 · 최종 판 · 베타 카드</li>
       <li><span class="k">과제전 전날 · 팀 · 개인</span> 전체 과제 최종 제출 · 개인 과제 최종 버전 · 개인 포트폴리오(PDF · 웹)</li>
     </ul>
     <p class="sm mut">마감 시각 · 제출 방법은 eTL 안내</p>
