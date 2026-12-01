@@ -2270,6 +2270,30 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 .w4-drt tr>th:first-child{width:150px;font-weight:800}
 .w4-drt td{font-weight:600}
 
+.w4-sbx{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:22px}
+.w4-sbx .sx-cut{display:flex;flex-direction:column;gap:10px}
+.w4-sbx .sx-top{display:flex;justify-content:space-between;align-items:center}
+.w4-sbx .sx-top b{font-size:21px}
+.w4-sbx .sx-tg{font-size:15px;font-weight:700;color:var(--accent);background:var(--accent-bg,#E3E7F6);border-radius:999px;padding:3px 10px}
+.w4-sbx .sx-fr{aspect-ratio:16/9;border:2.5px solid #222;border-radius:6px;background:#fff;position:relative;overflow:hidden}
+.w4-sbx .sx-phn{position:absolute;left:50%;top:8%;bottom:-6%;width:30%;transform:translateX(-50%);border:2.5px solid #222;border-radius:12px;background:#fff;display:flex;flex-direction:column;gap:5%;padding:10% 8%}
+.w4-sbx .sx-cd{flex:1;border:2px solid #555;border-radius:4px;background:radial-gradient(circle at 70% 35%,#555 0 3px,transparent 4px)}
+.w4-sbx .sx-cd.b{opacity:.6}.w4-sbx .sx-cd.c{opacity:.3}
+.w4-sbx .sx-ar{position:absolute;right:16%;top:38%;font-size:30px;line-height:1;font-weight:800}
+.w4-sbx .sx-pic{flex:2;border:2px dashed #555;border-radius:4px}
+.w4-sbx .sx-btn{flex:none;height:14%;border:2px solid #222;border-radius:5px;background:#F6D37A}
+.w4-sbx .sx-fg{position:absolute;right:30%;bottom:6%;width:14%;height:30%;border:2.5px solid #222;border-radius:40% 40% 10% 10%;background:#fff;transform:rotate(-20deg)}
+.w4-sbx .sx-win{position:absolute;inset:10% 12% 10% 12%;border:2.5px solid #222;background:repeating-linear-gradient(90deg,transparent 0 48%,#222 48% 50%,transparent 50%),#3A3550}
+.w4-sbx .sx-moon{position:absolute;right:16%;top:16%;width:14%;aspect-ratio:1;border-radius:50%;background:#F6D37A}
+.w4-sbx .sx-hand{position:absolute;left:24%;bottom:-8%;width:20%;height:58%;border:2.5px solid #222;border-radius:30% 30% 0 0;background:#fff}
+.w4-sbx .sx-hand i{position:absolute;left:12%;top:-30%;width:76%;height:62%;border:2.5px solid #222;border-radius:6px;background:#fff}
+.w4-sbx .sx-f4{background:#10131F}
+.w4-sbx .sx-cr{position:absolute;left:10%;top:14%;display:flex;flex-direction:column;gap:5px;color:#E8EBF5}
+.w4-sbx .sx-cr b{font-size:18px}.w4-sbx .sx-cr i{font-style:normal;font-size:12px;color:#A9B9F2}
+.w4-sbx .sx-qr{position:absolute;right:10%;top:50%;transform:translateY(-50%);width:26%;aspect-ratio:1;background:repeating-linear-gradient(90deg,#fff 0 6px,#10131F 6px 9px),#fff;outline:4px solid #fff;opacity:.9}
+.w4-sbx dl{display:grid;grid-template-columns:48px 1fr;gap:8px 10px;margin:0;font-size:19px;line-height:1.4}
+.w4-sbx dt{font-weight:800;color:var(--muted)}.w4-sbx dd{margin:0;font-weight:600}.w4-sbx dd.t{font-family:var(--mono)}
+
 </style>
 </head>
 <body>
@@ -2758,6 +2782,22 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
       <ul><li>컷은 화면이 바뀌는 단위, 컷마다 장면 1개</li><li>그림은 막대 인형 정도로, 화면 캡처를 붙여도 됨</li><li>기능, 사용 장면, 크레딧이 들어가면 순서는 자유</li><li>마지막 컷은 크레딧, 배포 주소, QR</li><li>소리 없이도 이해되게 자막</li><li>길이를 더해 합계 1–2분</li><li>실명, 위치, 알림이 나오지 않게</li></ul></div>
   </div>
   <p class="msg a" style="--d:.5s">끝나면 스토리보드를 docs/video.md로 옮기고 촬영 시작</p>
+</section>
+
+<section class="slide" id="sbex" data-title="스토리보드 예시" data-note="밤 창밖 영상의 스토리보드 예시. 컷마다 그림 1개와 화면, 자막, 길이를 적음. 그림은 이 정도 손그림이면 충분하고, 화면 캡처를 붙여도 됨. 이 예시는 기능 → 사용 장면 → 크레딧 순서이지만 순서는 팀이 정함(예: 사용 장면부터 시작하기, 게임처럼 이야기를 먼저 보여 주기). 마지막 컷에는 크레딧, 배포 주소, QR. 길이를 더해 합계가 1–2분인지 확인(이 예시는 일부 컷으로 1:00). 피그잼 안내 칸에도 같은 예시가 있음.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 밤 창밖, 컷마다 그림 1개와 화면, 자막, 길이</p>
+  <h2 class="a" style="--d:.2s">스토리보드 예시</h2>
+  <div class="w4-sbx a" style="--d:.3s">
+      <div class="sx-cut"><div class="sx-top"><b>컷 1</b><span class="sx-tg">기능</span></div><div class="sx-fr sx-f1"><span class="sx-phn"><i class="sx-cd"></i><i class="sx-cd b"></i><i class="sx-cd c"></i></span><span class="sx-ar">←</span></div>
+        <dl><dt>화면</dt><dd>휴대폰 화면 녹화로 창 3장 넘기기</dd><dt>자막</dt><dd>"부산, 오사카, 리스본의 오늘 밤"</dd><dt>길이</dt><dd class="t">0:20</dd></dl></div>
+      <div class="sx-cut"><div class="sx-top"><b>컷 2</b><span class="sx-tg">기능</span></div><div class="sx-fr sx-f2"><span class="sx-phn"><i class="sx-pic"></i><i class="sx-btn"></i></span><span class="sx-fg"></span></div>
+        <dl><dt>화면</dt><dd>휴대폰 화면 녹화로 내 창밖 사진 올리기</dd><dt>자막</dt><dd>"내 창밖도 한 장 남기기"</dd><dt>길이</dt><dd class="t">0:15</dd></dl></div>
+      <div class="sx-cut"><div class="sx-top"><b>컷 3</b><span class="sx-tg">사용 장면</span></div><div class="sx-fr sx-f3"><span class="sx-win"><i class="sx-moon"></i></span><span class="sx-hand"><i></i></span></div>
+        <dl><dt>화면</dt><dd>창가에서 휴대폰을 드는 손 (실사)</dd><dt>자막</dt><dd>"오늘 밤, 다른 도시의 창은 어떨까"</dd><dt>길이</dt><dd class="t">0:15</dd></dl></div>
+      <div class="sx-cut"><div class="sx-top"><b>컷 4</b><span class="sx-tg">크레딧</span></div><div class="sx-fr sx-f4"><span class="sx-cr"><b>밤 창밖</b><i>기획 ○○○</i><i>디자인 ○○○</i><i>개발 ○○○</i></span><span class="sx-qr"></span></div>
+        <dl><dt>화면</dt><dd>크레딧, 배포 주소, QR</dd><dt>자막</dt><dd>"기획 ○○○, 디자인 ○○○, 개발 ○○○"</dd><dt>길이</dt><dd class="t">0:10</dd></dl></div>
+  </div>
+  <p class="msg a" style="--d:.5s">그림은 이 정도면 충분, 순서는 팀이 정하기</p>
 </section>
 <section class="slide divider" id="div4" data-part="15주차 안내" data-title="15주차, 발표, 사용자 테스트" data-note="15주차 = 팀마다 한 줄 소개 · 영상 + 팀원마다 소감 1장(1분 포스트모템) → 마지막 사용자 테스트(최종 판) → 마무리. 발표가 끝나 긴장이 풀린 뒤 테스트. 포스트모템(회고) = 끝난 프로젝트에서 무엇이 막혔고 왜 그랬고 무엇을 바꿨는지, 다음에는 어떻게 할지 돌아보는 것. 시행착오를 나누는 시간 → 다른 팀이 다음 프로젝트에서 같은 곳에서 막히지 않게.">
   <div class="dvis fd" style="--d:.05s"><canvas data-pat="contour" width="1600" height="825" aria-hidden="true"></canvas><div class="dl"><span class="ko on" style="--k:0">한 줄 소개 & 영상</span><span class="ko" style="--k:1">팀원마다 1분</span><span class="ko" style="--k:2">마지막 사용자 테스트</span></div></div>
