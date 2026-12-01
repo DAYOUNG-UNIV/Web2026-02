@@ -2262,6 +2262,14 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 .w4-rule dt{font-size:20px;font-weight:800;color:#A9B9F2}
 .w4-rule dd{margin:0;font-size:21px;line-height:1.4;font-weight:600}
 
+.w4-drt{margin-top:18px;border:2px solid var(--line,#D9DBE0);border-radius:14px;overflow:hidden}
+.w4-drt .hd{display:flex;justify-content:space-between;background:#10131F;color:#A9B9F2;font-family:var(--mono);font-size:15px;padding:9px 18px}
+.w4-drt table{width:100%;border-collapse:collapse;font-size:19px;line-height:1.35}
+.w4-drt th,.w4-drt td{padding:10px 16px;border-top:1px solid #E4E6EB;text-align:left;vertical-align:top}
+.w4-drt tr:first-child th{border-top:0;background:var(--canvas);font-size:16px;color:var(--muted)}
+.w4-drt tr>th:first-child{width:150px;font-weight:800}
+.w4-drt td{font-weight:600}
+
 </style>
 </head>
 <body>
@@ -2590,29 +2598,17 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
 </section>
 
-<section class="slide" id="claudevid" data-title="Claude로 영상 만들기" data-note="선택이지만 시도해 보면 좋음. Claude Code는 영상 편집도 할 수 있음. 먼저 팀의 영상 규칙(화면 비, 해상도, 글꼴, 색, 자막 위치, 마지막 화면)을 파일 하나로 정하고, 스토리보드 표와 함께 넘김. 편집: 찍어 둔 화면 녹화와 실사 파일을 폴더에 넣고 FFmpeg로 자르기, 잇기, 자막(SRT) 입히기, 화면 비 맞추기를 요청. 휴대폰 세로 녹화는 16:9 화면 가운데에 두고 양옆은 배경색으로. 모션 그래픽: Remotion은 React 코드로 영상을 만드는 도구이고, 공식 문서에 Claude Code용 안내와 스킬이 있음(remotion.dev/docs/ai/claude-code). 제목, 자막, 크레딧 화면을 코드로 만들고 미리 보기에서 확인한 뒤 mp4로 렌더링. 컷 하나로 먼저 시험하고, 결과는 반드시 직접 보고 고침. 자동 자막은 읽어서 확인. 음악과 AI로 만든 이미지, 영상은 출처를 적음. Remotion 라이선스 조건은 공식 사이트에서 확인.">
-  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 영상 규칙을 먼저 정하고 스토리보드와 함께 맡기기</p>
+<section class="slide" id="claudevid" data-title="Claude로 영상 만들기" data-note="선택이지만 시도해 보면 좋음. Claude Code는 영상 편집도 할 수 있음. 순서: 먼저 매체별 디자인 규칙표를 Claude와 함께 정의하고(행은 항목, 열은 매체), 그다음 스토리보드 표와 함께 편집을 맡김. 규칙표의 기준은 이미 만든 웹 화면의 실제 값(CSS)에서 가져오고, 비어 있는 칸만 새로 정함. 매체끼리 값이 어긋나면 지우지 말고 표 아래 '정할 것'에 적어 팀이 결정. 표의 값은 밤 창밖 예시이고, 팀마다 자기 서비스의 값으로 채움. 편집: 찍어 둔 화면 녹화와 실사 파일을 폴더에 넣고 FFmpeg로 자르기, 잇기, 자막(SRT) 입히기, 화면 비 맞추기를 요청. 모션 그래픽: Remotion은 React 코드로 영상을 만드는 도구이고, 공식 문서에 Claude Code용 안내와 스킬이 있음(remotion.dev/docs/ai/claude-code). 컷 하나로 먼저 시험하고, 결과는 반드시 직접 보고 고침. 자동 자막은 읽어서 확인. 음악과 AI로 만든 이미지, 영상은 출처를 적음. Remotion 라이선스 조건은 공식 사이트에서 확인.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 디자인 규칙을 먼저 정의하고 편집 맡기기</p>
   <h2 class="a" style="--d:.2s">Claude로 영상 만들기</h2>
-  <div class="split a" style="--d:.3s;grid-template-columns:6fr 6fr">
-    <div class="col">
-      <div class="card flat"><span class="k">편집</span><h4>FFmpeg로 자르기, 잇기, 자막</h4><p>찍어 둔 화면 녹화와 실사 파일을 폴더에 넣고 요청</p></div>
-      <div class="card flat"><span class="k">모션 그래픽</span><h4>Remotion으로 제목, 자막, 크레딧</h4><p>React 코드로 만든 화면을 미리 보고 mp4로 렌더링</p></div>
-      <div class="card flat" style="--c:var(--accent)"><span class="k">요청 방법</span><h4>규칙 파일 + 스토리보드 표</h4><p>컷 하나로 먼저 시험하고, 결과는 직접 보고 고치기</p></div>
-    </div>
-    <div class="w4-rule">
-      <div class="hd">docs/video-rules.md</div>
-      <dl>
-        <dt>화면 비</dt><dd>16:9, 1920×1080, 30fps</dd>
-        <dt>세로 녹화</dt><dd>가운데에 두고 양옆은 배경색</dd>
-        <dt>글꼴과 색</dt><dd>서비스와 같은 글꼴, 색 2개 + 배경</dd>
-        <dt>자막</dt><dd>화면 아래쪽, 한 줄 내외, 배경 위에서도 읽히게</dd>
-        <dt>컷 길이</dt><dd>스토리보드 표의 길이대로</dd>
-        <dt>마지막 화면</dt><dd>크레딧, 배포 주소, QR을 3초 이상</dd>
-        <dt>출력</dt><dd>mp4 (H.264), 1–2분</dd>
-      </dl>
-    </div>
+  <div class="w4-xflow a" style="--d:.3s">
+    <span class="on">디자인 규칙표 정의</span><i>→</i><span>스토리보드와 함께 편집 요청</span><i>→</i><span>컷 1개로 시험</span><i>→</i><span>직접 보고 고치기</span>
   </div>
-  <p class="msg a" style="--d:.5s">팀의 영상 규칙 파일부터 만들기</p>
+  <div class="w4-drt a" style="--d:.4s">
+    <div class="hd"><span>docs/design-rules.md</span><span>예시, 밤 창밖</span></div>
+    <table><tr><th></th><th>웹 화면 (기준)</th><th>아카이빙 영상 16:9</th><th>휴대폰 세로 녹화</th></tr><tr><th>크기와 비율</th><td>390px 휴대폰 기준</td><td>1920×1080, 30fps</td><td>16:9 가운데, 양옆 배경색</td></tr><tr><th>색</th><td>배경 #10131F, 글자 흰색, 강조 #F6D37A</td><td>웹과 같은 3색</td><td>웹과 같은 3색</td></tr><tr><th>글꼴과 크기</th><td>Pretendard, 본문 16px</td><td>자막 48px, 제목 96px</td><td>자막 56px</td></tr><tr><th>여백</th><td>좌우 20px</td><td>가장자리 5% 안쪽</td><td>위아래 10% 비우기</td></tr><tr><th>자막</th><td>없음</td><td>아래쪽, 한 줄 내외, 반투명 배경</td><td>휴대폰 화면 바로 아래</td></tr><tr><th>움직임</th><td>화면 전환 0.2초</td><td>컷은 바로 자르기, 제목만 0.3초 페이드</td><td>영상과 같음</td></tr><tr><th>크레딧</th><td>README와 작품 페이지</td><td>마지막 화면 3초 이상, 이름, 맡은 일, 주소, QR</td><td>영상과 같음</td></tr></table>
+  </div>
+  <p class="sm mut a" style="--d:.5s;margin-top:14px">기준 값은 우리 웹 화면의 CSS에서 가져오기 / 매체끼리 어긋나는 값은 지우지 말고 표 아래 '정할 것'에 적기 / 편집은 FFmpeg, 제목과 크레딧 화면은 Remotion</p>
 </section>
 
 <section class="slide" id="readme" data-title="README" data-note="저장소 첫 화면 = 과제전 이후 작품의 설명서. 13주차까지 쌓인 docs/ 파일(requirements · alpha-test · beta-test · AI 사용 기록)을 README에서 링크로 이어 줌. 맨 위: 이름과 한 문장 · 배포 주소와 영상 링크 · 화면 캡처(docs/에 저장 → 주소가 닫혀도 남음). 그 아래: 쓰는 법 · 만든 방법 · 테스트에서 바꾼 것 · 알려진 한계(이슈 번호) · 팀 역할 · 출처. 실명 · 연락처는 팀원 각자 정함. 저장소 About(설명 · 주소 · topics)도 같은 한 문장으로. 틀은 실습 안내 페이지.">
