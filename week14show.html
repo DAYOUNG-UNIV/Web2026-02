@@ -2254,6 +2254,22 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 .w4-sbk{row-gap:18px}
 #sbrun .card ul li{font-size:21px}
 
+.w4-sb .ph.cr{background:repeating-linear-gradient(#10131F 0 9px,#10131F 9px 13px,#5A6380 13px 15px,#10131F 15px 18px);border:2px solid #10131F}
+
+.w4-rule{align-self:start;background:#10131F;color:#E8EBF5;border-radius:14px;padding:22px 26px}
+.w4-rule .hd{font-family:var(--mono);font-size:17px;color:#A9B9F2;margin-bottom:14px}
+.w4-rule dl{display:grid;grid-template-columns:140px 1fr;gap:18px 18px;margin:0}
+.w4-rule dt{font-size:20px;font-weight:800;color:#A9B9F2}
+.w4-rule dd{margin:0;font-size:21px;line-height:1.4;font-weight:600}
+
+.w4-drt{margin-top:18px;border:2px solid var(--line,#D9DBE0);border-radius:14px;overflow:hidden}
+.w4-drt .hd{display:flex;justify-content:space-between;background:#10131F;color:#A9B9F2;font-family:var(--mono);font-size:15px;padding:9px 18px}
+.w4-drt table{width:100%;border-collapse:collapse;font-size:19px;line-height:1.35}
+.w4-drt th,.w4-drt td{padding:10px 16px;border-top:1px solid #E4E6EB;text-align:left;vertical-align:top}
+.w4-drt tr:first-child th{border-top:0;background:var(--canvas);font-size:16px;color:var(--muted)}
+.w4-drt tr>th:first-child{width:150px;font-weight:800}
+.w4-drt td{font-weight:600}
+
 </style>
 </head>
 <body>
@@ -2400,20 +2416,20 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
   <div class="w4-cmp3 a" style="--d:.45s"><span class="k">순서</span><span>외부 사용자 테스트</span><i>→</i><span>수정 PR</span><i>→</i><span>15주차 마지막 사용자 테스트</span><i>→</i><span class="on">과제전 전날까지 문구 & 버그만</span></div>
 </section>
-<section class="slide" id="past" data-part="지난 학기 작품" data-title="지난 학기 과제전 작품" data-note="지난 학기 과제전 작품 몇 개를 같이 열어 봄(구글 드라이브에서 영상 · 화면 캡처 · README를 직접 열어 보여 줌). 작품마다 같은 순서로 봄: 첫 화면 5초 → 무엇을 하는 서비스인지 말할 수 있나 · 영상 첫 10초 → 무엇이 보이나 · README 첫 줄 → 처음 온 사람이 알 수 있나. 마지막으로 다른 작품과 구별되는 점 1가지를 말해 보기. 잘된 점을 먼저 짚고, 우리 팀이 가져올 1가지를 팀 메모에.">
-  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 구글 드라이브에서 열기 & 작품마다 같은 순서로</p>
+<section class="slide" id="past" data-part="지난 학기 작품" data-title="지난 학기 과제전 작품" data-note="지난 학기 과제전 작품 몇 개를 구글 드라이브에서 열어 함께 봄(영상, 화면 캡처, 소개 글). 작품마다 양식이 다르고 정해진 순서도 없음. 구성만 참고하고, 각 팀이 자기 작품을 어떻게 소개했는지에 집중. 볼 점: 첫 화면에서 무엇을 하는 서비스인지 보이나, 영상이 사용 장면부터 보여 주나, 소개 글에서 무엇을 왜 만들었는지 알 수 있나. 잘된 점을 먼저 짚고, 우리 팀 작품을 잘 소개할 방법 1가지를 팀 메모에. 양식은 자유.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 구성은 참고하고 양식은 자유롭게</p>
   <h2 class="a" style="--d:.2s">지난 학기 과제전 작품</h2>
   <div class="w4-look row a" style="--d:.3s">
-    <div><b>5초</b><span>첫 화면 & 무엇을 하는 서비스인가</span></div>
-    <div><b>10초</b><span>영상 첫 장면 & 무엇이 보이나</span></div>
-    <div><b>첫 줄</b><span>README & 처음 온 사람이 알 수 있나</span></div>
-    <div class="on"><b>차이</b><span>다른 작품과 구별되는 점</span></div>
+    <div><b>첫 화면</b><span>무엇을 하는 서비스인지 바로 보이나</span></div>
+    <div><b>영상</b><span>사용 장면이 먼저 나오나</span></div>
+    <div><b>소개 글</b><span>무엇을 왜 만들었는지 알 수 있나</span></div>
+    <div class="on"><b>우리 팀</b><span>우리 작품을 가장 잘 보여 줄 방법</span></div>
   </div>
-  <p class="msg a" style="--d:.5s">우리 팀이 가져올 1가지를 팀 메모에</p>
+  <p class="msg a" style="--d:.5s">우리 작품을 잘 소개할 방법 1가지를 팀 메모에</p>
 </section>
 
-<section class="slide" id="page" data-title="잘 정리된 작품 페이지" data-note="과제전에서 관람객이 보는 순서대로 정리한 작품 페이지 예시(밤 창밖 · 예시 데이터). ① 서비스를 한 문장으로 · 누구의 어떤 장면 ② 실제 화면 · 실제 데이터 · 임시 데이터나 기본 아이콘 없이 ③ 영상은 첫 화면에서 바로 재생 · 자막 ④ 바로 써 보기 · 휴대폰은 QR ⑤ 만든 사람과 역할 · 저장소 · 영상 길이와 같은 설명은 짧게. 이 순서가 먼저 보이게. 작품 페이지는 서비스 첫 화면과 따로 만들어도 되고(예: about.html) README로 대신해도 됨.">
-  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 관람객이 보는 순서, 예시, 밤 창밖</p>
+<section class="slide" id="page" data-title="잘 정리된 작품 페이지" data-note="작품 페이지에 들어가면 좋은 것의 예시(밤 창밖, 예시 데이터). 양식과 순서는 팀이 자유롭게 정하고, 우리 작품을 가장 잘 소개하는 쪽을 고름. ① 서비스를 한 문장으로 · 누구의 어떤 장면 ② 실제 화면 · 실제 데이터 · 임시 데이터나 기본 아이콘 없이 ③ 영상은 첫 화면에서 바로 재생 · 자막 ④ 바로 써 보기 · 휴대폰은 QR ⑤ 만든 사람과 역할 · 저장소 · 영상 길이와 같은 설명은 짧게. 작품 페이지는 서비스 첫 화면과 따로 만들어도 되고(예: about.html) README로 대신해도 됨.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 구성 예시, 밤 창밖</p>
   <h2 class="a" style="--d:.2s">잘 정리된 작품 페이지</h2>
   <div class="split a" style="--d:.3s;grid-template-columns:6.6fr 5.4fr">
     <div class="w4-page">
@@ -2484,7 +2500,7 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 </section>
 
 <section class="slide" id="check" data-title="폴리싱 체크리스트" data-note="과제전 전에 팀이 함께 확인. 눌러서 체크. 화면 상태: 빈 상태 · 로딩 · 오류 화면을 일부러 만들어 보기(네트워크 Offline · 데이터 지우기). 휴대폰: 360px 폭 · 가로 스크롤 없음 · 터치 영역. 대체 텍스트: 뜻이 있는 이미지마다 · 꾸밈 이미지는 alt=&quot;&quot;. 실제 데이터: Lorem ipsum · 홍길동 · test123 · 깨진 이미지 지우기. 탭 제목 · 파비콘 · 공유 미리보기(og:title · og:image): 과제전 링크를 메신저로 보낼 때 보이는 것. 콘솔 빨간 오류. 키보드 Tab 순서 · 포커스 표시. 명도 대비: 글자와 배경. 출처: 사진 · 글꼴 · 아이콘 · AI로 만든 이미지 표시. 체크 결과는 실습 안내 페이지의 표에 · 못 고친 것은 이슈로.">
-  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 과제전 전, 팀이 함께, 눌러서 체크</p>
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 과제전 전, 팀이 함께</p>
   <h2 class="a" style="--d:.2s">폴리싱 체크리스트</h2>
   <div class="ticks mt a w4-ticks" style="--d:.3s">
     <label><input type="checkbox"><span>빈 상태, 로딩, 오류 화면<small>Offline & 데이터 지우고 보기</small></span></label>
@@ -2545,7 +2561,7 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   <p class="msg a" style="--d:.5s">과제전에서 개인 작업도 함께 보여 주기를 추천</p>
 </section>
 
-<section class="slide" id="format" data-title="기능 소개 영상 & 트레일러 영상" data-note="아카이빙 영상은 1–2분 · 두 형식 중 하나를 팀이 피그잼에서 고름. 기능 소개 영상: 주요 기능을 하나씩 보여 주며 어떻게 쓰는지 안내 · 화면 녹화가 중심 · 자막으로 단계 안내 · 처음 쓰는 사람이 따라 할 수 있게 · 도구형 · 정보형 서비스에 어울림. 구조 예: 문제 장면 → 서비스 한 문장 → 기능 1 · 2 · 3 → 배포 주소. 트레일러 영상: 분위기와 장면으로 궁금하게 만듦 · 실사 장면과 짧은 화면 컷 · 음악 · 기능은 전부 보여 주지 않음 · 감상형 · 경험형 서비스에 어울림. 구조 예: 장면 → 질문 한 줄 → 짧은 시연 컷 → 제목 · 주소. 어느 쪽이든 처음 10초는 사용 장면부터 · 소리 없이도 이해되게 자막 · 마지막 화면에 배포 주소와 QR을 몇 초 멈춤. 시간 칸은 2분 예시 · 1분이면 비율 그대로 줄임. 어떻게 쓰는지 전부 보여 주는 일은 전체 플로우 녹화가 맡음.">
+<section class="slide" id="format" data-title="기능 소개 영상 & 트레일러 영상" data-note="아카이빙 영상은 1–2분 · 두 형식 중 하나를 팀이 피그잼에서 고름. 기능 소개 영상: 주요 기능을 하나씩 보여 주며 어떻게 쓰는지 안내 · 화면 녹화가 중심 · 자막으로 단계 안내 · 처음 쓰는 사람이 따라 할 수 있게 · 도구형 · 정보형 서비스에 어울림. 구조 예: 문제 장면 → 서비스 한 문장 → 기능 1 · 2 · 3 → 배포 주소. 트레일러 영상: 분위기와 장면으로 궁금하게 만듦 · 실사 장면과 짧은 화면 컷 · 음악 · 기능은 전부 보여 주지 않음 · 감상형 · 경험형 서비스에 어울림. 구조 예: 장면 → 질문 한 줄 → 짧은 시연 컷 → 제목 · 주소. 어느 쪽이든 기능, 사용 장면, 크레딧이 들어가면 되고 순서는 팀이 정함(예: 사용 장면부터 시작하기, 게임처럼 이야기를 먼저 보여 주기). 소리 없이도 이해되게 자막 · 마지막 화면에 배포 주소와 QR을 몇 초 멈춤. 시간 칸은 2분 예시 · 1분이면 비율 그대로 줄임. 어떻게 쓰는지 전부 보여 주는 일은 전체 플로우 녹화가 맡음.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 아카이빙 영상 1–2분, 팀이 하나 고르기, 예시 2분</p>
   <h2 class="a" style="--d:.2s">기능 소개 영상 & 트레일러 영상</h2>
   <div class="w4-fmt a" style="--d:.3s">
@@ -2557,22 +2573,22 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
       <p class="fit">어울리는 서비스, 감상형, 경험형</p></div>
   </div>
   <div class="g3 a" style="--d:.45s;margin-top:22px">
-    <div class="card flat"><span class="k">처음 10초</span><h4>사용 장면부터</h4></div>
+    <div class="card flat"><span class="k">들어갈 것</span><h4>기능, 사용 장면, 크레딧 (순서는 자유)</h4></div>
     <div class="card flat"><span class="k">자막</span><h4>소리 없이 틀어 둬도 이해되게</h4></div>
     <div class="card flat"><span class="k">마지막 화면</span><h4>배포 주소 & QR을 몇 초 멈춤</h4></div>
   </div>
 </section>
 
-<section class="slide" id="conti" data-title="영상 스토리보드" data-note="스토리보드(콘티) = 찍기 전에 장면마다 화면 · 자막 · 길이를 적은 표. 스토리보드 없이 찍으면 다시 찍는 일이 많음. 예시 · 밤 창밖 · 일부 장면. 오른쪽: 녹화 · 편집 도구. macOS Shift+Command+5(화면 녹화) · Windows 캡처 도구의 녹화 · 휴대폰 화면 녹화(제어 센터 · 빠른 설정). 편집은 익숙한 도구로(CapCut · iMovie · Clipchamp 등) · 자동 자막은 꼭 고쳐 읽기. 개인정보(실명 · 위치 · 알림)가 화면에 나오지 않게 시연용 데이터로. 스토리보드는 피그잼 영상 기획 ④ 칸에 · 컷마다 그림 · 화면 · 자막 · 길이 · 틀은 실습 안내 페이지.">
-  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 피그잼 ④, 장면마다 화면, 자막, 길이, 예시, 기능 소개 영상</p>
+<section class="slide" id="conti" data-title="영상 스토리보드" data-note="스토리보드(콘티) = 찍기 전에 장면마다 화면 · 자막 · 길이를 적은 표. 스토리보드 없이 찍으면 다시 찍는 일이 많음. 예시는 밤 창밖의 일부 장면으로, 기능을 보여 주고 사용 장면을 보여 준 뒤 만든 사람 크레딧으로 끝남. 이 순서는 예시이고, 세 요소가 들어가면 순서는 팀이 정함. 베타 전후처럼 개선된 점은 영상보다 포스트모템과 README에서 다룸. 오른쪽: 녹화 · 편집 도구. macOS Shift+Command+5(화면 녹화) · Windows 캡처 도구의 녹화 · 휴대폰 화면 녹화(제어 센터 · 빠른 설정). 편집은 익숙한 도구로(CapCut · iMovie · Clipchamp 등) · 자동 자막은 꼭 고쳐 읽기. 개인정보(실명 · 위치 · 알림)가 화면에 나오지 않게 시연용 데이터로. 스토리보드는 피그잼 영상 기획 ④ 칸에 · 컷마다 그림 · 화면 · 자막 · 길이 · 틀은 실습 안내 페이지.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 피그잼 ④, 장면마다 화면, 자막, 길이, 예시, 기능과 사용 장면, 크레딧</p>
   <h2 class="a" style="--d:.2s">영상 스토리보드</h2>
   <div class="split a" style="--d:.3s;grid-template-columns:8fr 4fr">
     <div class="w4-sb">
       <span class="h">장면</span><span class="h">화면</span><span class="h">자막</span><span class="h">길이</span>
-      <b>1</b><span class="scn"><i class="ph night"></i><em>창가에서 휴대폰을 드는 손</em></span><span>"오늘 밤, 다른 도시의 창은 어떨까"</span><span class="t">0:10</span>
-      <b>2</b><span class="scn"><i class="ph ui"></i><em>첫 화면 & 서비스 이름</em></span><span>"밤 창밖 & 낯선 도시의 창을 넘겨 보는 웹"</span><span class="t">0:10</span>
-      <b>3</b><span class="scn"><i class="ph ui"></i><em>창 3장 넘기기 & 휴대폰 화면 녹화</em></span><span>"부산, 오사카, 리스본의 오늘 밤"</span><span class="t">0:25</span>
-      <b>4</b><span class="scn"><i class="ph cmp"></i><em>베타 전 & 뒤 화면 나란히</em></span><span>"베타에서 6명 중 3명이 막힌 버튼 → 6명 중 6명"</span><span class="t">0:15</span>
+      <b>1</b><span class="scn"><i class="ph ui"></i><em>창 3장 넘기기 & 휴대폰 화면 녹화</em></span><span>"부산, 오사카, 리스본의 오늘 밤"</span><span class="t">0:20</span>
+      <b>2</b><span class="scn"><i class="ph ui"></i><em>내 창밖 사진 올리기 & 휴대폰 화면 녹화</em></span><span>"내 창밖도 한 장 남기기"</span><span class="t">0:15</span>
+      <b>3</b><span class="scn"><i class="ph night"></i><em>창가에서 휴대폰을 드는 손 (실사)</em></span><span>"오늘 밤, 다른 도시의 창은 어떨까"</span><span class="t">0:15</span>
+      <b>4</b><span class="scn"><i class="ph cr"></i><em>크레딧 & 배포 주소, QR</em></span><span>"기획 ○○○, 디자인 ○○○, 개발 ○○○"</span><span class="t">0:10</span>
     </div>
     <div class="col">
       <div class="card flat"><span class="k">화면 녹화</span><p>macOS <code>Shift</code>+<code>⌘</code>+<code>5</code>, Windows 캡처 도구, 휴대폰 화면 녹화</p></div>
@@ -2580,6 +2596,19 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
       <div class="card flat" style="--c:var(--no)"><span class="k">화면에 나오지 않게</span><p>실명, 위치, 알림, 시연용 데이터로</p></div>
     </div>
   </div>
+</section>
+
+<section class="slide" id="claudevid" data-title="Claude로 영상 만들기" data-note="선택이지만 시도해 보면 좋음. Claude Code는 영상 편집도 할 수 있음. 순서: 먼저 매체별 디자인 규칙표를 Claude와 함께 정의하고(행은 항목, 열은 매체), 그다음 스토리보드 표와 함께 편집을 맡김. 규칙표의 기준은 이미 만든 웹 화면의 실제 값(CSS)에서 가져오고, 비어 있는 칸만 새로 정함. 매체끼리 값이 어긋나면 지우지 말고 표 아래 '정할 것'에 적어 팀이 결정. 표의 값은 밤 창밖 예시이고, 팀마다 자기 서비스의 값으로 채움. 편집: 찍어 둔 화면 녹화와 실사 파일을 폴더에 넣고 FFmpeg로 자르기, 잇기, 자막(SRT) 입히기, 화면 비 맞추기를 요청. 모션 그래픽: Remotion은 React 코드로 영상을 만드는 도구이고, 공식 문서에 Claude Code용 안내와 스킬이 있음(remotion.dev/docs/ai/claude-code). 컷 하나로 먼저 시험하고, 결과는 반드시 직접 보고 고침. 자동 자막은 읽어서 확인. 음악과 AI로 만든 이미지, 영상은 출처를 적음. Remotion 라이선스 조건은 공식 사이트에서 확인.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 디자인 규칙을 먼저 정의하고 편집 맡기기</p>
+  <h2 class="a" style="--d:.2s">Claude로 영상 만들기</h2>
+  <div class="w4-xflow a" style="--d:.3s">
+    <span class="on">디자인 규칙표 정의</span><i>→</i><span>스토리보드와 함께 편집 요청</span><i>→</i><span>컷 1개로 시험</span><i>→</i><span>직접 보고 고치기</span>
+  </div>
+  <div class="w4-drt a" style="--d:.4s">
+    <div class="hd"><span>docs/design-rules.md</span><span>예시, 밤 창밖</span></div>
+    <table><tr><th></th><th>웹 화면 (기준)</th><th>아카이빙 영상 16:9</th><th>휴대폰 세로 녹화</th></tr><tr><th>크기와 비율</th><td>390px 휴대폰 기준</td><td>1920×1080, 30fps</td><td>16:9 가운데, 양옆 배경색</td></tr><tr><th>색</th><td>배경 #10131F, 글자 흰색, 강조 #F6D37A</td><td>웹과 같은 3색</td><td>웹과 같은 3색</td></tr><tr><th>글꼴과 크기</th><td>Pretendard, 본문 16px</td><td>자막 48px, 제목 96px</td><td>자막 56px</td></tr><tr><th>여백</th><td>좌우 20px</td><td>가장자리 5% 안쪽</td><td>위아래 10% 비우기</td></tr><tr><th>자막</th><td>없음</td><td>아래쪽, 한 줄 내외, 반투명 배경</td><td>휴대폰 화면 바로 아래</td></tr><tr><th>움직임</th><td>화면 전환 0.2초</td><td>컷은 바로 자르기, 제목만 0.3초 페이드</td><td>영상과 같음</td></tr><tr><th>크레딧</th><td>README와 작품 페이지</td><td>마지막 화면 3초 이상, 이름, 맡은 일, 주소, QR</td><td>영상과 같음</td></tr></table>
+  </div>
+  <p class="sm mut a" style="--d:.5s;margin-top:14px">기준 값은 우리 웹 화면의 CSS에서 가져오기 / 매체끼리 어긋나는 값은 지우지 말고 표 아래 '정할 것'에 적기 / 편집은 FFmpeg, 제목과 크레딧 화면은 Remotion</p>
 </section>
 
 <section class="slide" id="readme" data-title="README" data-note="저장소 첫 화면 = 과제전 이후 작품의 설명서. 13주차까지 쌓인 docs/ 파일(requirements · alpha-test · beta-test · AI 사용 기록)을 README에서 링크로 이어 줌. 맨 위: 이름과 한 문장 · 배포 주소와 영상 링크 · 화면 캡처(docs/에 저장 → 주소가 닫혀도 남음). 그 아래: 쓰는 법 · 만든 방법 · 테스트에서 바꾼 것 · 알려진 한계(이슈 번호) · 팀 역할 · 출처. 실명 · 연락처는 팀원 각자 정함. 저장소 About(설명 · 주소 · topics)도 같은 한 문장으로. 틀은 실습 안내 페이지.">
@@ -2708,7 +2737,7 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
 </section>
 
-<section class="slide" id="sbrun" data-title="영상 기획 조별 토의와 스토리보드" data-note="피그잼 '14주차 영상 기획' 우리 팀 칸에서 진행. 시작 전에 진행 · 기록 · 그리는 사람을 정함. ① 주요 기능: 각자 포스트잇에 영상에서 보여 주고 싶은 기능이나 장면을 1개씩 적어 붙임 → 겹치는 것을 묶고 3개까지 고름. ② 안내 질문: 처음 온 사람이 물을 질문과 답이 되는 화면 · 외부 사용자 테스트에서 들은 질문도. ③ 영상 형식: 기능 소개 영상 / 트레일러 영상 중 1가지와 채택한 이유(한 줄 내외). ④ 스토리보드: 컷 칸마다 그림(손그림 · 막대 인형 정도 · 화면 캡처를 붙여도 됨) · 화면 · 자막 · 길이를 적고 합계 1–2분인지 확인. 컷 = 화면이 바뀌는 단위. 처음 10초는 사용 장면 · 마지막 컷은 서비스 이름 · 배포 주소 · QR. ⑤ 찍을 목록: 찍을 것 · 컷 번호 · 방법 · 맡은 사람 · 언제. 끝나면 스토리보드를 docs/video.md로 옮기고 촬영 · 편집 → 15주차 수업 전 제출. 돌아다니며 ④가 비어 있는 팀부터 봄.">
+<section class="slide" id="sbrun" data-title="영상 기획 조별 토의와 스토리보드" data-note="피그잼 '14주차 영상 기획' 우리 팀 칸에서 진행. 시작 전에 진행 · 기록 · 그리는 사람을 정함. ① 주요 기능: 각자 포스트잇에 영상에서 보여 주고 싶은 기능이나 장면을 1개씩 적어 붙임 → 겹치는 것을 묶고 3개까지 고름. ② 안내 질문: 처음 온 사람이 물을 질문과 답이 되는 화면 · 외부 사용자 테스트에서 들은 질문도. ③ 영상 형식: 기능 소개 영상 / 트레일러 영상 중 1가지와 채택한 이유(한 줄 내외). ④ 스토리보드: 컷 칸마다 그림(손그림 · 막대 인형 정도 · 화면 캡처를 붙여도 됨) · 화면 · 자막 · 길이를 적고 합계 1–2분인지 확인. 컷 = 화면이 바뀌는 단위. 기능, 사용 장면, 크레딧이 들어가면 순서는 자유 · 마지막 컷은 서비스 이름 · 배포 주소 · QR. ⑤ 찍을 목록: 찍을 것 · 컷 번호 · 방법 · 맡은 사람 · 언제. 끝나면 스토리보드를 docs/video.md로 옮기고 촬영 · 편집 → 15주차 수업 전 제출. 돌아다니며 ④가 비어 있는 팀부터 봄.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 피그잼 '14주차 영상 기획' 우리 팀 칸에서 진행, 기록, 그리는 사람을 정하고 시작</p>
   <h2 class="a" style="--d:.2s">영상 기획 조별 토의와 스토리보드</h2>
   <div class="w4-xflow a" style="--d:.3s">
@@ -2726,7 +2755,7 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
       <div><span class="ph"><i></i></span><b>컷 8</b><small>화면, 자막, 길이</small></div>
     </div>
     <div class="card flat"><span class="k">스토리보드 그리는 법</span>
-      <ul><li>컷은 화면이 바뀌는 단위, 컷마다 장면 1개</li><li>그림은 막대 인형 정도로, 화면 캡처를 붙여도 됨</li><li>처음 10초는 사용 장면, 마지막 컷은 배포 주소와 QR</li><li>소리 없이도 이해되게 자막</li><li>길이를 더해 합계 1–2분</li><li>실명, 위치, 알림이 나오지 않게</li></ul></div>
+      <ul><li>컷은 화면이 바뀌는 단위, 컷마다 장면 1개</li><li>그림은 막대 인형 정도로, 화면 캡처를 붙여도 됨</li><li>기능, 사용 장면, 크레딧이 들어가면 순서는 자유</li><li>마지막 컷은 크레딧, 배포 주소, QR</li><li>소리 없이도 이해되게 자막</li><li>길이를 더해 합계 1–2분</li><li>실명, 위치, 알림이 나오지 않게</li></ul></div>
   </div>
   <p class="msg a" style="--d:.5s">끝나면 스토리보드를 docs/video.md로 옮기고 촬영 시작</p>
 </section>
