@@ -2239,6 +2239,21 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 .w4-xfix .later em{background:var(--canvas)}
 #extfix .w4-cmp3{zoom:1}
 
+/* past row · storyboard frames (12-01) */
+.w4-look.row{flex-direction:row;gap:18px;margin-top:40px;align-items:stretch}
+.w4-look.row>div{flex:1;grid-template-columns:1fr;align-content:center;text-align:center;padding:48px 20px;gap:16px;min-height:300px}
+.w4-look.row b{font-size:48px}.w4-look.row span{font-size:24px}
+#past .w4-look.row{zoom:1}
+.w4-sbk{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-content:start}
+.w4-sbk>div{display:flex;flex-direction:column;gap:6px}
+.w4-sbk .ph{aspect-ratio:16/9;border:2px solid var(--strong);border-radius:6px;background:#fff;position:relative;overflow:hidden}
+.w4-sbk .ph i{position:absolute;left:50%;bottom:12%;width:18%;height:52%;transform:translateX(-50%);border-left:2px solid var(--muted);border-right:2px solid var(--muted)}
+.w4-sbk .ph i::before{content:"";position:absolute;left:50%;top:-34%;width:70%;aspect-ratio:1;transform:translateX(-50%);border:2px solid var(--muted);border-radius:50%}
+.w4-sbk b{font-size:19px}.w4-sbk small{font-size:16px;color:var(--muted);font-weight:600;border-top:1px dashed var(--line);padding-top:6px}
+#sbrun .w4-xflow{font-size:20px}
+.w4-sbk{row-gap:18px}
+#sbrun .card ul li{font-size:21px}
+
 </style>
 </head>
 <body>
@@ -2278,7 +2293,7 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
 </section>
 
-<section class="slide" id="road" data-title="14주차 · 15주차 · 과제전" data-note="14주차(오늘): 외부 사용자 테스트 설계 · 시연 전 수정 목록 마무리 · 폴리싱 · 피그잼 영상 구상 · README. 15주차 전까지: 외부 사용자 테스트 시행 · 영상 촬영 · 편집. 기능 동결은 그대로 → 새 기능 없이 다듬기만. 15주차: 수업 시작 전에 영상 · 발표 자료 제출 → 팀마다 한 줄 소개 · 영상 → 팀원마다 소감 1장 · 1분 → 질문 → 마지막 팀이 끝나면 바로 마지막 사용자 테스트(최종 판 · 베타 카드 그대로) → 마무리. 과제전 전날: 팀 · 개인 전체 과제 최종 제출(과제전은 학기 종료 뒤). 과제전: 배포 주소 + 아카이빙 영상 + README + 개인 포트폴리오가 전시됨. 15주차 상영본을 과제전에 그대로 씀 → 오늘부터 과제전용으로 만들기.">
+<section class="slide" id="road" data-title="14주차 · 15주차 · 과제전" data-note="14주차(오늘): 외부 사용자 테스트 설계 · 14주차 전 수정 목록 마무리 · 폴리싱 · 피그잼 영상 구상 · README. 15주차 전까지: 외부 사용자 테스트 시행 · 영상 촬영 · 편집. 기능 동결은 그대로 → 새 기능 없이 다듬기만. 15주차: 수업 시작 전에 영상 · 발표 자료 제출 → 팀마다 한 줄 소개 · 영상 → 팀원마다 소감 1장 · 1분 → 질문 → 마지막 팀이 끝나면 바로 마지막 사용자 테스트(최종 판 · 베타 카드 그대로) → 마무리. 과제전 전날: 팀 · 개인 전체 과제 최종 제출(과제전은 학기 종료 뒤). 과제전: 배포 주소 + 아카이빙 영상 + README + 개인 포트폴리오가 전시됨. 15주차 상영본을 과제전에 그대로 씀 → 오늘부터 과제전용으로 만들기.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 15주차 상영본을 과제전에 그대로</p>
   <h2 class="a" style="--d:.2s">14주차 · 15주차 · 과제전</h2>
   <div class="w4-road a" style="--d:.3s">
@@ -2389,20 +2404,11 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 <section class="slide" id="past" data-part="지난 학기 작품" data-title="지난 학기 과제전 작품" data-note="지난 학기 과제전 작품 몇 개를 같이 열어 봄(구글 드라이브에서 영상 · 화면 캡처 · README를 직접 열어 보여 줌). 작품마다 같은 순서로 봄: 첫 화면 5초 → 무엇을 하는 서비스인지 말할 수 있나 · 영상 첫 10초 → 무엇이 보이나 · README 첫 줄 → 처음 온 사람이 알 수 있나. 마지막으로 '이 작품이 다른 작품과 구별되는 점' 하나를 말해 보기. 잘된 점을 먼저 짚고, 우리 팀이 가져올 것 하나를 팀 메모에.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 구글 드라이브에서 열기 · 작품마다 같은 순서로</p>
   <h2 class="a" style="--d:.2s">지난 학기 과제전 작품</h2>
-  <div class="split a" style="--d:.3s;grid-template-columns:7.6fr 4.4fr">
-    <div class="w4-past">
-      <div class="pc"><span class="th"><i></i></span><b>작품 1</b><small>구글 드라이브 · 수업 때 열기</small></div>
-      <div class="pc"><span class="th"><i></i></span><b>작품 2</b><small>구글 드라이브 · 수업 때 열기</small></div>
-      <div class="pc"><span class="th"><i></i></span><b>작품 3</b><small>구글 드라이브 · 수업 때 열기</small></div>
-    </div>
-    <div class="col">
-      <div class="w4-look">
-        <div><b>5초</b><span>첫 화면 · 무엇을 하는 서비스인가</span></div>
-        <div><b>10초</b><span>영상 첫 장면 · 무엇이 보이나</span></div>
-        <div><b>첫 줄</b><span>README · 처음 온 사람이 알 수 있나</span></div>
-        <div class="on"><b>차이</b><span>다른 작품과 구별되는 점</span></div>
-      </div>
-    </div>
+  <div class="w4-look row a" style="--d:.3s">
+    <div><b>5초</b><span>첫 화면 · 무엇을 하는 서비스인가</span></div>
+    <div><b>10초</b><span>영상 첫 장면 · 무엇이 보이나</span></div>
+    <div><b>첫 줄</b><span>README · 처음 온 사람이 알 수 있나</span></div>
+    <div class="on"><b>차이</b><span>다른 작품과 구별되는 점</span></div>
   </div>
   <p class="msg a" style="--d:.5s">우리 팀이 가져올 것 하나를 팀 메모에</p>
 </section>
@@ -2558,9 +2564,9 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
 </section>
 
-<section class="slide" id="conti" data-title="영상 콘티" data-note="콘티(스토리보드) = 찍기 전에 장면마다 화면 · 자막 · 길이를 적은 표. 콘티 없이 찍으면 다시 찍는 일이 많음. 예시 · 밤 창밖 · 일부 장면. 오른쪽: 녹화 · 편집 도구. macOS Shift+Command+5(화면 녹화) · Windows 캡처 도구의 녹화 · 휴대폰 화면 녹화(제어 센터 · 빠른 설정). 편집은 익숙한 도구로(CapCut · iMovie · Clipchamp 등) · 자동 자막은 꼭 고쳐 읽기. 개인정보(실명 · 위치 · 알림)가 화면에 나오지 않게 시연용 데이터로. 콘티는 피그잼 영상 구상 ④ 칸에 · 틀은 실습 안내 페이지.">
+<section class="slide" id="conti" data-title="영상 스토리보드" data-note="스토리보드(콘티) = 찍기 전에 장면마다 화면 · 자막 · 길이를 적은 표. 스토리보드 없이 찍으면 다시 찍는 일이 많음. 예시 · 밤 창밖 · 일부 장면. 오른쪽: 녹화 · 편집 도구. macOS Shift+Command+5(화면 녹화) · Windows 캡처 도구의 녹화 · 휴대폰 화면 녹화(제어 센터 · 빠른 설정). 편집은 익숙한 도구로(CapCut · iMovie · Clipchamp 등) · 자동 자막은 꼭 고쳐 읽기. 개인정보(실명 · 위치 · 알림)가 화면에 나오지 않게 시연용 데이터로. 스토리보드는 피그잼 영상 기획 ④ 칸에 · 컷마다 그림 · 화면 · 자막 · 길이 · 틀은 실습 안내 페이지.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 피그잼 ④ · 장면마다 화면 · 자막 · 길이 · 예시 · 기능 소개 영상</p>
-  <h2 class="a" style="--d:.2s">영상 콘티</h2>
+  <h2 class="a" style="--d:.2s">영상 스토리보드</h2>
   <div class="split a" style="--d:.3s;grid-template-columns:8fr 4fr">
     <div class="w4-sb">
       <span class="h">장면</span><span class="h">화면</span><span class="h">자막</span><span class="h">길이</span>
@@ -2691,16 +2697,39 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
     </div>
   </div>
 </section>
-<section class="slide" id="plan" data-part="영상 구상" data-title="피그잼 · 영상 구상" data-note="피그잼 보드 우리 팀 칸에 팀이 함께 채움 · 순서대로. ① 주요 기능: 영상에서 보여 줄 기능 3개까지 · 한 줄씩. ② 안내 질문: 처음 온 사람이 물을 질문(예: '어디서 올려요?' '다른 도시는 어떻게 봐요?')과 답이 되는 화면 · 외부 사용자 테스트에서 들은 질문도 여기로. ③ 영상 형식: 기능 소개 영상 / 트레일러 영상 중 하나 · 고른 이유 한 줄. ④ 콘티: 장면 · 화면 · 자막 · 길이 · 1–2분. ⑤ 찍을 목록: 전체 플로우 녹화 · 화면 녹화 컷 · 실사 장면 · 설명 영상(선택) · 맡은 사람. 예시 · 밤 창밖. 보드 주소는 eTL 공지.">
+<section class="slide" id="plan" data-part="영상 구상" data-title="피그잼 · 영상 구상" data-note="피그잼 보드 오른쪽 끝 '14주차 영상 기획' 우리 팀 칸에 팀이 함께 채움 · 순서대로. ① 주요 기능: 영상에서 보여 줄 기능 3개까지 · 한 줄씩. ② 안내 질문: 처음 온 사람이 물을 질문(예: '어디서 올려요?' '다른 도시는 어떻게 봐요?')과 답이 되는 화면 · 외부 사용자 테스트에서 들은 질문도 여기로. ③ 영상 형식: 기능 소개 영상 / 트레일러 영상 중 하나 · 고른 이유 한 줄. ④ 스토리보드: 컷마다 그림 · 화면 · 자막 · 길이 · 합계 1–2분. ⑤ 찍을 목록: 전체 플로우 녹화 · 화면 녹화 컷 · 실사 장면 · 설명 영상(선택) · 맡은 사람. 예시 · 밤 창밖. 보드 주소는 eTL 공지.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 피그잼 보드 우리 팀 칸 · 예시 · 밤 창밖</p>
   <h2 class="a" style="--d:.2s">피그잼 · 영상 구상</h2>
   <div class="w4-fj a" style="--d:.3s">
     <div><b class="n">1</b><h4>주요 기능</h4><span class="st">창 넘겨 보기</span><span class="st">내 창 남기기</span><span class="st">내가 남긴 창 다시 찾기</span><small>3개까지</small></div>
     <div><b class="n">2</b><h4>안내 질문</h4><span class="st y">"어디서 올려요?"<em>→ 첫 화면 버튼</em></span><span class="st y">"다른 도시는요?"<em>→ 넘기기</em></span><small>질문 → 답이 되는 화면</small></div>
     <div class="on"><b class="n">3</b><h4>영상 형식</h4><span class="ch"><i class="x">기능 소개</i><i class="o">트레일러</i></span><span class="st">밤 사진의 분위기가 중심이라서</span><small>하나 · 고른 이유</small></div>
-    <div><b class="n">4</b><h4>콘티</h4><span class="sb"><i></i><i></i><i></i><i></i></span><small>장면 · 화면 · 자막 · 길이</small></div>
+    <div><b class="n">4</b><h4>스토리보드</h4><span class="sb"><i></i><i></i><i></i><i></i></span><small>컷마다 그림 · 자막 · 길이</small></div>
     <div><b class="n">5</b><h4>찍을 목록</h4><span class="ls"><i>전체 플로우 녹화 · B</i><i>실사 · 창가 · C</i><i>화면 녹화 컷 · D</i></span><small>맡은 사람까지</small></div>
   </div>
+</section>
+
+<section class="slide" id="sbrun" data-title="영상 기획 조별 토의 · 스토리보드" data-note="피그잼 '14주차 영상 기획' 우리 팀 칸에서 진행. 시작 전에 진행 · 기록 · 그리는 사람을 정함. ① 주요 기능: 각자 포스트잇에 영상에서 보여 주고 싶은 기능이나 장면을 하나씩 적어 붙임 → 겹치는 것을 묶고 3개까지 고름. ② 안내 질문: 처음 온 사람이 물을 질문과 답이 되는 화면 · 외부 사용자 테스트에서 들은 질문도. ③ 영상 형식: 기능 소개 영상 / 트레일러 영상 중 하나 · 고른 이유 한 줄. ④ 스토리보드: 컷 칸마다 그림(손그림 · 막대 인형 정도 · 화면 캡처를 붙여도 됨) · 화면 · 자막 · 길이를 적고 합계 1–2분인지 확인. 컷 = 화면이 바뀌는 단위. 처음 10초는 사용 장면 · 마지막 컷은 서비스 이름 · 배포 주소 · QR. ⑤ 찍을 목록: 찍을 것 · 컷 번호 · 방법 · 맡은 사람 · 언제. 끝나면 스토리보드를 docs/video.md로 옮기고 촬영 · 편집 → 15주차 수업 전 제출. 돌아다니며 ④가 비어 있는 팀부터 봄.">
+  <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 피그잼 '14주차 영상 기획' 우리 팀 칸 · 진행 · 기록 · 그리는 사람</p>
+  <h2 class="a" style="--d:.2s">영상 기획 조별 토의 · 스토리보드</h2>
+  <div class="w4-xflow a" style="--d:.3s">
+    <span>① 주요 기능 · 포스트잇</span><i>→</i><span>② 안내 질문</span><i>→</i><span>③ 영상 형식</span><i>→</i><span class="on">④ 스토리보드</span><i>→</i><span>⑤ 찍을 목록</span>
+  </div>
+  <div class="split a" style="--d:.4s;grid-template-columns:7fr 5fr;margin-top:22px">
+    <div class="w4-sbk">
+      <div><span class="ph"><i></i></span><b>컷 1</b><small>화면 · 자막 · 길이</small></div>
+      <div><span class="ph"><i></i></span><b>컷 2</b><small>화면 · 자막 · 길이</small></div>
+      <div><span class="ph"><i></i></span><b>컷 3</b><small>화면 · 자막 · 길이</small></div>
+      <div><span class="ph"><i></i></span><b>컷 4</b><small>화면 · 자막 · 길이</small></div>
+      <div><span class="ph"><i></i></span><b>컷 5</b><small>화면 · 자막 · 길이</small></div>
+      <div><span class="ph"><i></i></span><b>컷 6</b><small>화면 · 자막 · 길이</small></div>
+      <div><span class="ph"><i></i></span><b>컷 7</b><small>화면 · 자막 · 길이</small></div>
+      <div><span class="ph"><i></i></span><b>컷 8</b><small>화면 · 자막 · 길이</small></div>
+    </div>
+    <div class="card flat"><span class="k">스토리보드 그리는 법</span>
+      <ul><li>컷 = 화면이 바뀌는 단위 · 한 컷에 한 장면</li><li>그림은 막대 인형 정도 · 화면 캡처를 붙여도 됨</li><li>처음 10초는 사용 장면 · 마지막 컷은 배포 주소 · QR</li><li>소리 없이도 이해되게 자막</li><li>길이를 더해 합계 1–2분</li><li>실명 · 위치 · 알림이 나오지 않게</li></ul></div>
+  </div>
+  <p class="msg a" style="--d:.5s">끝나면 스토리보드를 docs/video.md로 · 촬영 · 편집</p>
 </section>
 <section class="slide divider" id="div4" data-part="15주차 안내" data-title="15주차 · 발표 · 사용자 테스트" data-note="15주차 = 팀마다 한 줄 소개 · 영상 + 팀원마다 소감 1장(1분 포스트모템) → 마지막 사용자 테스트(최종 판) → 마무리. 발표가 끝나 긴장이 풀린 뒤 테스트. 포스트모템(회고) = 끝난 프로젝트에서 무엇이 막혔고 왜 그랬고 무엇을 바꿨는지, 다음에는 어떻게 할지 돌아보는 것. 시행착오를 나누는 시간 → 다른 팀이 다음 프로젝트에서 같은 곳에서 막히지 않게.">
   <div class="dvis fd" style="--d:.05s"><canvas data-pat="contour" width="1600" height="825" aria-hidden="true"></canvas><div class="dl"><span class="ko on" style="--k:0">한 줄 소개 · 영상</span><span class="ko" style="--k:1">팀원마다 1분</span><span class="ko" style="--k:2">마지막 사용자 테스트</span></div></div>

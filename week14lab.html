@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>14주차 · 과제전 준비 · 실습 안내</title>
-<meta name="description" content="웹프로그래밍개론 14주차 실습 안내. 과제전 준비를 위한 폴리싱 체크리스트 · AI Slop 피하기 · 화면 문구 · 갤러리 워크 한 장 틀 · 아카이빙 영상 콘티 · README · 개인 포트폴리오 · 15주차 1분 포스트모템 틀과 예시.">
+<meta name="description" content="웹프로그래밍개론 14주차 실습 안내. 과제전 준비를 위한 폴리싱 체크리스트 · AI Slop 피하기 · 화면 문구 · 갤러리 워크 한 장 틀 · 아카이빙 영상 스토리보드 · README · 개인 포트폴리오 · 15주차 1분 포스트모템 틀과 예시.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 
@@ -641,7 +641,7 @@ figure.shot figcaption .exq{vertical-align:1px}
     <li><a href="#summary">14주차 · 15주차 · 과제전</a><a href="#ext">외부 사용자 테스트</a><a href="#look">지난 학기 작품</a></li>
     <li><a href="#polish">폴리싱</a></li>
     <li><a href="#gallery">갤러리 워크</a></li>
-    <li><a href="#video">제출물 · 영상 형식</a><a href="#plan">피그잼 · 영상 구상</a><a href="#readme">README</a><a href="#onepage">개인 포트폴리오</a></li>
+    <li><a href="#video">제출물 · 영상 형식</a><a href="#plan">영상 기획 · 스토리보드</a><a href="#readme">README</a><a href="#onepage">개인 포트폴리오</a></li>
     <li><a href="#final">최종 제출 · 과제전</a><a href="#w15">15주차 · 발표 · 사용자 테스트</a></li>
     <li class="sep" aria-hidden="true"></li>
     <li><a href="#next">오늘 점검 · 다음 주까지</a></li>
@@ -905,23 +905,31 @@ figure.shot figcaption .exq{vertical-align:1px}
   </section>
 
   <section class="sec" id="plan">
-    <h2>피그잼 · 영상 구상<small>피그잼 보드 우리 팀 칸 · 순서대로</small></h2>
+    <h2>영상 기획 조별 토의 · 스토리보드<small>피그잼 보드 오른쪽 끝 '14주차 영상 기획' 우리 팀 칸 · 순서대로</small></h2>
+    <ul class="bul">
+      <li>시작 전 · 진행 · 기록 · 그리는 사람 정하기</li>
+      <li>① 각자 포스트잇에 영상에서 보여 주고 싶은 기능이나 장면을 하나씩 붙이고, 겹치는 것을 묶어 3개까지 고르기</li>
+      <li>② 처음 온 사람이 물을 질문과 답이 되는 화면 · ③ 영상 형식 하나와 고른 이유</li>
+      <li>④ 스토리보드 · 컷 칸마다 그림(손그림 · 막대 인형 정도 · 화면 캡처를 붙여도 됨) · 화면 · 자막 · 길이 · 합계 1–2분</li>
+      <li>⑤ 찍을 목록 · 찍을 것 · 컷 번호 · 방법 · 맡은 사람 · 언제</li>
+      <li>끝나면 스토리보드를 아래 틀로 <code>docs/video.md</code>에 옮기기</li>
+    </ul>
     <div class="twrap"><table class="tbl">
       <tr><th>칸</th><th>쓸 것</th><th>예 · 밤 창밖</th></tr>
       <tr><td>① 주요 기능</td><td>영상에서 보여 줄 기능 3개까지 · 한 줄씩</td><td>창 넘겨 보기 · 내 창 남기기 · 내가 남긴 창 다시 찾기</td></tr>
       <tr><td>② 안내 질문</td><td>처음 온 사람이 물을 질문 → 답이 되는 화면 · 외부 사용자 테스트에서 들은 질문도</td><td>"어디서 올려요?" → 첫 화면 버튼 · "다른 도시는요?" → 넘기기</td></tr>
       <tr><td>③ 영상 형식</td><td>기능 소개 영상 · 트레일러 영상 중 하나 · 고른 이유 한 줄</td><td>트레일러 · 밤 사진의 분위기가 중심이라서</td></tr>
-      <tr><td>④ 콘티</td><td>장면 · 화면 · 자막 · 길이 · 1–2분</td><td>아래 틀</td></tr>
+      <tr><td>④ 스토리보드</td><td>컷마다 그림 · 화면 · 자막 · 길이 · 합계 1–2분 · 컷 = 화면이 바뀌는 단위</td><td>아래 틀</td></tr>
       <tr><td>⑤ 찍을 목록</td><td>전체 플로우 녹화 · 화면 녹화 컷 · 실사 장면 · 설명 영상(선택) · 맡은 사람</td><td>전체 플로우 녹화 · B · 창가 실사 · C · 화면 녹화 컷 · D</td></tr>
     </table></div>
-    <p class="sm mut">기능 소개 영상이면 ②의 질문 순서가 장면 순서 · 트레일러면 ②의 질문 하나를 영상 속 질문 한 줄로 · 보드 주소는 eTL 공지</p>
+    <p class="sm mut">기능 소개 영상이면 ②의 질문 순서가 컷 순서 · 트레일러면 ②의 질문 하나를 영상 속 질문 한 줄로 · 피그잼 스토리보드 칸 아래에 컷마다 그림 · 화면 · 자막 · 길이 · 보드 주소는 eTL 공지</p>
 
-    <div class="h3">콘티 틀</div>
-    <div class="cpy"><div class="cpy-h"><span>docs/video.md</span><button class="cp" type="button">복사</button></div><pre class="ko"><code># 아카이빙 영상 콘티
+    <div class="h3">스토리보드 틀</div>
+    <div class="cpy"><div class="cpy-h"><span>docs/video.md</span><button class="cp" type="button">복사</button></div><pre class="ko"><code># 아카이빙 영상 스토리보드
 형식: (기능 소개 · 트레일러) · 이유: (한 줄)
 길이: (1–2분)
 
-| 장면 | 화면 | 자막 | 길이 | 맡은 사람 |
+| 컷 | 화면 | 자막 | 길이 | 맡은 사람 |
 |---|---|---|---|---|
 | 1 | 창가에서 휴대폰을 드는 손 | "오늘 밤, 다른 도시의 창은 어떨까" | 0:10 | |
 | 2 | 첫 화면 · 서비스 이름 | "밤 창밖 · 낯선 도시의 창을 넘겨 보는 웹" | 0:10 | |
@@ -1075,7 +1083,7 @@ docs/alpha-test.md · docs/beta-test.md
       <li>외부 사용자 테스트 설계 · 누구 · 과업 · 동의 · 기록</li>
       <li>폴리싱 체크리스트 · 못 고친 것은 이슈로</li>
       <li>갤러리 워크 · 적용할 것 1개 · tasks.md</li>
-      <li>피그잼 영상 구상 ①–⑤ · 콘티 <code>docs/video.md</code></li>
+      <li>피그잼 영상 기획 ①–⑤ · 스토리보드 <code>docs/video.md</code></li>
       <li>1분 포스트모템 · 팀원끼리 시행착오 나누기</li>
       <li><span class="k">15주차 수업 전 · 팀</span> 외부 사용자 테스트 시행 → 폴리싱 PR 병합 → <code>v1.0</code> 태그 → 촬영 · 편집 → README → 아카이빙 영상 · 전체 플로우 녹화 · 팀 발표 자료 제출</li>
       <li><span class="k">15주차 수업 전 · 개인</span> 1분 대본 · 포스트모템 슬라이드 1장 · 개인 포트폴리오 초안</li>
