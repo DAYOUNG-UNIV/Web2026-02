@@ -2293,7 +2293,7 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 .w15-seq i,.w15-per i,.w15-form i,.w15-next i{font-style:normal;font-size:34px;color:var(--muted);flex:none}
 .w15-per{display:flex;align-items:center;gap:18px;margin-top:50px;background:var(--canvas);border-radius:14px;padding:22px 28px}
 .w15-per .k{font-size:20px;font-weight:800;color:var(--muted);margin-right:10px}
-.w15-per div{display:flex;align-items:center;gap:12px;background:#fff;border:2px solid var(--line);border-radius:12px;padding:14px 22px}
+.w15-per div{display:flex;align-items:center;gap:12px;background:#fff;border:2px solid var(--line);border-radius:12px;padding:14px 20px;flex-wrap:wrap}
 .w15-per b{font-size:27px}
 .w15-per small{font-size:19px;color:var(--ink2);font-weight:600}
 .w15-per .ic{width:48px;height:38px}
@@ -2358,6 +2358,23 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 #show .w15-ex{zoom:1.22}#show .w15-ex .card{min-height:250px}
 #end .w15-next,#end .g2{zoom:1.2}
 #final .w15-sub2{zoom:1.05}
+.w15-order li.st{background:transparent;padding:0;border:0;gap:12px}
+.w15-order li.st>div{flex:1;background:var(--canvas);border-radius:12px;padding:20px 20px 22px;border-top:6px solid var(--strong);display:flex;flex-direction:column;gap:6px}
+.w15-order li.st b{font-size:56px;min-height:56px;margin-bottom:auto}
+.w15-order li.st h4{font-size:30px}
+.w15-order li.st p{font-size:21px}
+.w15-rot{display:grid;grid-template-columns:560px 1fr;gap:50px;align-items:center;flex:1;min-height:0;margin-top:6px}
+.w15-ring{width:560px;height:560px}
+.w15-ring .kp{fill:#10131F;stroke:none}
+.w15-rl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.w15-rl li{display:grid;grid-template-columns:150px 1fr 170px;align-items:center;gap:18px;background:var(--canvas);border-radius:12px;padding:16px 22px}
+.w15-rl b{font-size:26px}
+.w15-rl small{font-size:20px;color:var(--ink2);font-weight:600}
+.w15-rl .pr{display:flex;gap:8px}
+.w15-rl .pr i{flex:1;height:18px;border-radius:9px;background:#fff;border:2px solid var(--accent-line)}
+.w15-rl .pr i.on{background:var(--accent);border-color:var(--accent)}
+.w15-rl li.kp{grid-template-columns:150px 1fr;background:#fff;border:2px solid #10131F}
+.w15-order li.st p{font-weight:400}
 </style>
 </head>
 <body>
@@ -2365,10 +2382,10 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
 <div id="stage" role="region" aria-roledescription="슬라이드 덱" aria-label="15주차 · 기말 발표">
   <header class="top"><span class="wm">웹프로그래밍개론 <b>15주차</b></span><span id="partName"></span><span id="pageNo"></span></header>
   <div class="deck" id="deck">
-<section class="slide" id="cover" data-part="시작" data-title="표지" data-note="15주차 = 기말 발표. 순서: 소개 영상 상영 → 팀끼리 상호 테스트 → 상호평가 → 시상식 → 마무리. 과제전은 12월 17일(목)과 18일(금). 조작: 방향키, Space로 넘기기, T 목차, N 메모, F 전체 화면.">
+<section class="slide" id="cover" data-part="시작" data-title="표지" data-note="15주차 = 기말 발표. 순서: 소개 영상 상영(팀마다 영상 → 소감과 포스트모템 1장) → 팀끼리 상호 테스트 → 상호평가 → 쉬는 시간 → 시상식 → 마무리. 과제전은 12월 17일(목)과 18일(금). 조작: 방향키, Space로 넘기기, T 목차, N 메모, F 전체 화면.">
   <p class="kick a" style="--d:.1s">웹프로그래밍개론 <b>15주차</b></p>
   <h1 class="a" style="--d:.2s">기말 발표</h1>
-  <p class="sub a" style="--d:.3s">소개 영상 상영, 상호 테스트와 상호평가, 시상식</p>
+  <p class="sub a" style="--d:.3s">소개 영상과 포스트모템, 상호 테스트와 상호평가, 시상식</p>
   <div class="w15-cov a" style="--d:.4s">
     <span>A</span><span>B</span><span>E</span><span>F</span><span>G</span>
   </div>
@@ -2377,34 +2394,37 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
 </section>
 
-<section class="slide" id="order" data-title="오늘 순서" data-note="시간은 진행을 보며 조정하고 순서만 고정. 소개 영상 상영(팀 순서 A, B, E, F, G) → 상호 테스트(라운드 4번, 모든 팀을 한 번씩) → 쉬는 시간 → 상호평가 폼 작성 → 시상식(폼 집계로 부문별 수상 팀 발표) → 마무리(최종 제출, 과제전 안내). 준비물: 노트북, 휴대폰, 팀 배포 주소(v1.0), 베타 때 쓴 과업 카드.">
+<section class="slide" id="order" data-title="오늘 순서" data-note="시간은 진행을 보며 조정하고 순서만 고정. 소개 영상 상영(팀 순서 A, B, E, F, G, 팀마다 영상 → 소감과 포스트모템 1장 → 질문) → 상호 테스트(라운드 4번, 모든 팀을 한 번씩) → 상호평가 폼 작성 → 쉬는 시간(이 사이에 폼 집계) → 시상식(부문별 수상 팀 발표) → 마무리(최종 제출, 과제전 안내). 준비물: 노트북, 휴대폰, 팀 배포 주소(v1.0), 베타 때 쓴 과업 카드.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 준비물: 노트북, 휴대폰, 배포 주소, 과업 카드</p>
   <h2 class="a" style="--d:.2s">오늘 순서</h2>
   <ol class="w15-order a" style="--d:.3s">
-    <li><b>1</b><h4>소개 영상 상영</h4><p>❶ 팀 프로젝트 소개 영상, 팀마다 질문</p></li>
-    <li><b>2</b><h4>상호 테스트</h4><p>다른 팀 작품을 직접 써 보기</p></li>
+    <li><b>1</b><h4>소개 영상 상영</h4><p>팀마다 영상, 소감과 포스트모템 1장</p></li>
+    <li class="st">
+      <div><b>2</b><h4>상호 테스트</h4><p>다른 팀 작품을 직접 써 보기</p></div>
+      <div><b>3</b><h4>상호평가</h4><p>구글 폼 작성</p></div>
+    </li>
     <li class="sp"><b></b><h4>쉬는 시간</h4></li>
-    <li><b>3</b><h4>상호평가</h4><p>구글 폼 작성</p></li>
     <li><b>4</b><h4>시상식</h4><p>부문별 수상 팀</p></li>
     <li><b>5</b><h4>마무리</h4><p>최종 제출, 과제전 안내</p></li>
   </ol>
 </section>
 
-<section class="slide" id="screen" data-part="소개 영상 상영" data-title="소개 영상 상영" data-note="15주차 수업 전에 [기말 ❶❷❸] 과제란에 낸 YouTube 링크를 강사 노트북에서 순서대로 재생 → 연결 시간 줄이기. 순서는 A, B, E, F, G(바꿀 때는 수업 시작 때 안내). 팀마다: 영상 재생 → 다른 팀과 강사의 질문 1~2개 → 다음 팀. 보는 사람은 상호평가 폼의 '좋았던 점, 개선되었으면 하는 점'과 PixelCraft Award(소개 영상)에 쓸 장면을 메모. 영상이 안 열리면 그 팀은 마지막 순서로.">
+<section class="slide" id="screen" data-part="소개 영상 상영" data-title="소개 영상과 포스트모템" data-note="15주차 수업 전에 [기말 ❶❷❸] 과제란에 낸 YouTube 링크를 강사 노트북에서 순서대로 재생 → 연결 시간 줄이기. 순서는 A, B, E, F, G(바꿀 때는 수업 시작 때 안내). 팀마다: 영상 재생 → 팀 전원이 앞으로 나와 소감과 포스트모템 1장(시행착오, 원인, 바꾼 방법) → 다른 팀과 강사의 질문 1~2개 → 다음 팀. 발표 자료는 팀당 1장, 도구 자유. 보는 사람은 상호평가 폼의 '좋았던 점, 개선되었으면 하는 점'과 PixelCraft Award(소개 영상)에 쓸 장면을 메모. 영상이 안 열리면 그 팀은 마지막 순서로.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 상호평가에 쓸 장면 메모</p>
-  <h2 class="a" style="--d:.2s">❶ 팀 프로젝트 소개 영상 상영</h2>
+  <h2 class="a" style="--d:.2s">❶ 팀 프로젝트 소개 영상과 포스트모템</h2>
   <div class="w15-seq a" style="--d:.3s">
     <div><span>A</span></div><i>→</i><div><span>B</span></div><i>→</i><div><span>E</span></div><i>→</i><div><span>F</span></div><i>→</i><div><span>G</span></div>
   </div>
   <div class="w15-per a" style="--d:.45s">
     <span class="k">팀마다</span>
     <div><span class="ic vid"><i></i></span><b>영상</b><small>1~2분</small></div><i>→</i>
-    <div><b>질문</b><small>다른 팀과 강사, 1~2개</small></div><i>→</i>
+    <div><b>소감과 포스트모템 1장</b><small>팀 전원이 앞으로</small></div><i>→</i>
+    <div><b>질문</b><small>1~2개</small></div><i>→</i>
     <div><b>다음 팀</b></div>
   </div>
 </section>
 
-<section class="slide" id="ptest" data-part="상호 테스트" data-title="상호 테스트 방식" data-note="베타 테스트와 같은 방식, 최종 판(v1.0 배포 주소)으로. 라운드마다 팀원 1명은 자기 팀 자리에 남아 지킴이(진행과 기록), 나머지는 라운드 표의 팀으로 이동해 테스터. 지킴이는 라운드마다 바꿈 → 모두 3번 이상 다른 팀을 테스트. 테스터의 절반은 자기 휴대폰으로. 과업 카드는 베타 카드 그대로(5초 테스트, 과업 3개, 확인 질문) → 알파, 베타, 최종을 같은 질문으로 비교. 테스터는 소리 내어 생각하기, 지킴이는 돕지 않고 막힌 곳과 들은 말을 기록. 라운드가 끝나면 종소리 → 다음 팀으로. 고칠 것은 문구와 버그만(기능 동결) → 과제전 전 최종 마감까지.">
+<section class="slide" id="ptest" data-part="상호 테스트" data-title="상호 테스트 방식" data-note="베타 테스트와 같은 방식, 최종 판(v1.0 배포 주소)으로. 라운드마다 팀원 1명은 자기 팀 자리에 남아 지킴이(진행과 기록), 나머지는 시계 방향 옆 팀으로 이동해 테스터. 지킴이는 라운드마다 바꿈 → 모두 3번 이상 다른 팀을 테스트. 테스터의 절반은 자기 휴대폰으로. 과업 카드는 베타 카드 그대로(5초 테스트, 과업 3개, 확인 질문) → 알파, 베타, 최종을 같은 질문으로 비교. 테스터는 소리 내어 생각하기, 지킴이는 돕지 않고 막힌 곳과 들은 말을 기록. 라운드가 끝나면 종소리 → 다음 팀으로. 고칠 것은 문구와 버그만(기능 동결) → 과제전 전 최종 마감까지.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 최종 판 v1.0, 베타 과업 카드 그대로</p>
   <h2 class="a" style="--d:.2s">상호 테스트 방식</h2>
   <div class="w15-roles a" style="--d:.3s">
@@ -2416,7 +2436,7 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
       <p class="sm">라운드마다 교대</p>
     </div>
     <div class="go">
-      <span class="k">라운드 표의 팀으로 이동</span>
+      <span class="k">시계 방향 옆 팀으로 이동</span>
       <div class="ppl"><span></span><span></span><span></span><span></span></div>
       <h4>나머지는 테스터</h4>
       <p>5초 테스트, 과업 3개, 확인 질문, 소리 내어 생각하기</p>
@@ -2425,23 +2445,22 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
 </section>
 
-<section class="slide" id="rounds" data-title="상호 테스트 라운드 표" data-note="5개 팀이 원을 이루는 순서 A → B → E → F → G → A. 라운드 1은 1칸, 라운드 2는 2칸, 라운드 3은 3칸, 라운드 4는 4칸 시계 방향으로 이동 → 라운드 4번이면 모든 팀이 다른 4개 팀을 한 번씩 테스트하고, 라운드마다 팀마다 손님 팀은 1팀. 표에서 행 = 테스터의 팀, 칸 = 그 라운드에 찾아갈 팀. 팀원이 4명 이하인 팀은 지킴이 없이 라운드를 비울 수 있음(남는 팀은 강사가 조정).">
+<section class="slide" id="rounds" data-title="상호 테스트 회전" data-note="팀 자리 5곳이 원을 이룸. 라운드마다 테스터는 시계 방향으로 옆 팀 자리로 1칸 이동, 지킴이는 자기 팀 자리에 남고 라운드마다 교대. 라운드 1 = 바로 옆 팀, 라운드 2 = 2칸, 라운드 3 = 3칸, 라운드 4 = 4칸 → 4번이면 다른 4개 팀을 모두 한 번씩 테스트하고, 라운드마다 팀마다 손님 팀은 1팀. 라운드가 끝나면 종소리 → 다음 팀으로. 팀원이 4명 이하인 팀은 강사가 조정.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 라운드 4번으로 다른 팀을 모두 한 번씩</p>
-  <h2 class="a" style="--d:.2s">상호 테스트 라운드 표</h2>
-  <table class="w15-rt a" style="--d:.3s">
-    <thead><tr><th>테스터의 팀</th><th>라운드 1</th><th>라운드 2</th><th>라운드 3</th><th>라운드 4</th></tr></thead>
-    <tbody>
-      <tr><th><span class="t">A</span></th><td><span>B</span></td><td><span>E</span></td><td><span>F</span></td><td><span>G</span></td></tr>
-      <tr><th><span class="t">B</span></th><td><span>E</span></td><td><span>F</span></td><td><span>G</span></td><td><span>A</span></td></tr>
-      <tr><th><span class="t">E</span></th><td><span>F</span></td><td><span>G</span></td><td><span>A</span></td><td><span>B</span></td></tr>
-      <tr><th><span class="t">F</span></th><td><span>G</span></td><td><span>A</span></td><td><span>B</span></td><td><span>E</span></td></tr>
-      <tr><th><span class="t">G</span></th><td><span>A</span></td><td><span>B</span></td><td><span>E</span></td><td><span>F</span></td></tr>
-    </tbody>
-  </table>
-  <p class="w15-sub a" style="--d:.4s">라운드마다 지킴이 교대</p>
+  <h2 class="a" style="--d:.2s">상호 테스트 회전</h2>
+  <div class="w15-rot a" style="--d:.3s">
+    <svg class="w15-ring" viewBox="0 0 600 600" role="img" aria-label="팀 자리 5곳이 원을 이루고, 테스터는 라운드마다 시계 방향으로 옆 팀으로 이동"><defs><marker id="rk" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--accent)"/></marker></defs><g class="arc" fill="none" stroke="var(--accent)" stroke-width="10" stroke-linecap="round" marker-end="url(#rk)"><path d="M368 101A210 210 0 0 1 468 174"/><path d="M510 303A210 210 0 0 1 472 421"/><path d="M362 501A210 210 0 0 1 238 501"/><path d="M128 421A210 210 0 0 1 90 303"/><path d="M132 174A210 210 0 0 1 232 101"/></g><g class="tb" fill="var(--canvas)" stroke="#10131F" stroke-width="4"><circle cx="300" cy="90" r="58"/><circle class="kp" cx="300" cy="90" r="16"/><circle cx="500" cy="235" r="58"/><circle class="kp" cx="500" cy="235" r="16"/><circle cx="423" cy="470" r="58"/><circle class="kp" cx="423" cy="470" r="16"/><circle cx="177" cy="470" r="58"/><circle class="kp" cx="177" cy="470" r="16"/><circle cx="100" cy="235" r="58"/><circle class="kp" cx="100" cy="235" r="16"/></g><text x="300" y="292" text-anchor="middle" font-size="34" font-weight="800" fill="var(--accent)">시계 방향</text><text x="300" y="334" text-anchor="middle" font-size="24" font-weight="600" fill="var(--ink2)">옆 팀으로 1칸씩</text></svg>
+    <ol class="w15-rl">
+      <li><b>라운드 1</b><span class="pr"><i class="on"></i><i></i><i></i><i></i></span><small>옆 팀</small></li>
+      <li><b>라운드 2</b><span class="pr"><i class="on"></i><i class="on"></i><i></i><i></i></span><small>1칸 더</small></li>
+      <li><b>라운드 3</b><span class="pr"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><small>1칸 더</small></li>
+      <li><b>라운드 4</b><span class="pr"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><small>다른 팀 모두</small></li>
+      <li class="kp"><b>지킴이</b><small>자기 팀 자리, 라운드마다 교대</small></li>
+    </ol>
+  </div>
 </section>
 
-<section class="slide" id="peer" data-part="상호평가" data-title="상호평가 폼" data-note="폼 주소는 eTL 공지와 화면의 QR로 안내(공개 저장소에 주소를 두지 않음). 지난 학기와 같은 구성. 다른 팀 평가: 내 팀을 고르면 나머지 4개 팀만 나옴, 팀마다 좋았던 점과 개선되었으면 하는 점(구체적인 장면, 기능, 화면). 시상 투표: 최우수 웹사이트와 심사평, 6개 부문. 본인 팀에 준 표는 집계에서 빠짐. 내 기여와 팀원 평가는 강사만 보고 팀원에게 공개하지 않음 → 솔직하게. 팀 피드백은 쓴 사람 이름 없이 각 팀에 전달. 다 쓰면 시상식.">
+<section class="slide" id="peer" data-part="상호평가" data-title="상호평가 폼" data-note="폼 주소는 eTL 공지와 화면의 QR로 안내(공개 저장소에 주소를 두지 않음). 지난 학기와 같은 구성. 다른 팀 평가: 내 팀을 고르면 나머지 4개 팀만 나옴, 팀마다 좋았던 점과 개선되었으면 하는 점(구체적인 장면, 기능, 화면). 시상 투표: 최우수 웹사이트와 심사평, 6개 부문. 본인 팀에 준 표는 집계에서 빠짐. 내 기여와 팀원 평가는 강사만 보고 팀원에게 공개하지 않음 → 솔직하게. 팀 피드백은 쓴 사람 이름 없이 각 팀에 전달. 다 쓰면 쉬는 시간 → 그동안 집계 → 시상식.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 폼 주소는 eTL 공지와 화면의 QR</p>
   <h2 class="a" style="--d:.2s">상호평가 폼</h2>
   <div class="w15-form a" style="--d:.3s">
@@ -2501,7 +2520,7 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   <p class="msg a" style="--d:.5s">최종 마감 뒤에는 배포 주소와 저장소 main 그대로</p>
 </section>
 
-<section class="slide" id="end" data-title="오늘 이후" data-note="오늘 상호 테스트 기록 → 문구와 버그만 고치기 → 과제전 전 최종 마감까지 제출. 라운지 서울 책자를 이미 가져간 학생은 전시에 쓸 수 있게 가져오기. 강의평가 기간이면 참여 부탁. 궁금한 점은 eTL 메시지. 한 학기 수고 많았다는 인사로 마무리.">
+<section class="slide" id="end" data-title="오늘 이후" data-note="오늘 상호 테스트 기록 → 문구와 버그만 고치기 → 과제전 전 최종 마감까지 제출. 라운지 서울 책자를 이미 가져간 학생은 전시에 쓸 수 있게 가져오기. 궁금한 점은 eTL 메시지. 한 학기 수고 많았다는 인사로 마무리.">
   <p class="eyebrow a" style="--d:.1s"><span class="mono">//</span> 궁금한 점은 eTL 메시지</p>
   <h2 class="a" style="--d:.2s">오늘 이후</h2>
   <div class="w15-next a" style="--d:.3s">
@@ -2511,7 +2530,6 @@ kbd{display:inline-block;font-family:var(--mono);font-size:17px;font-weight:600;
   </div>
   <div class="g2 a" style="--d:.45s;margin-top:26px">
     <div class="card flat"><span class="k">라운지 서울 책자</span><p>가져간 학생은 과제전 전시에 쓸 수 있게 가져오기</p></div>
-    <div class="card flat"><span class="k">강의평가</span><p>한 학기 수업에 대한 의견 남기기</p></div>
   </div>
 </section>
 
